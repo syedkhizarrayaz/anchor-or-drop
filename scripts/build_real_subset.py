@@ -64,7 +64,7 @@ def build():
     return rows
 
 
-def write_sheet(rows, path):
+def write_sheet(rows, path, last_step="8. When done, run: python scripts/import_real_labels.py"):
     wb = Workbook()
     ws = wb.active
     ws.title = "labels"
@@ -109,7 +109,7 @@ def write_sheet(rows, path):
         "5. cause: copy a short phrase from the text word for word.",
         "6. business_line and event_type: choose from the drop-down lists.",
         "7. exclude: put Y when the row should not be used (give the reason in labeller_notes).",
-        "8. When done, run: python scripts/import_real_labels.py",
+        last_step,
     ]
     for i, line in enumerate(lines, start=1):
         guide.cell(row=i, column=1, value=line)

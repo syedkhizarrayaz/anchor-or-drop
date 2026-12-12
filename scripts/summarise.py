@@ -41,7 +41,8 @@ def mean_sd(vals):
 
 
 def score_file(path, gold, anchor_prompt, apply_gate):
-    rows = config.read_jsonl(path)
+    # a reply for a notice that was later excluded from the labelled set has no gold record
+    rows = [r for r in config.read_jsonl(path) if r["id"] in gold]
     results = [process(gold[r["id"]], r["reply"]["content"], anchor_prompt, apply_gate) for r in rows]
     m = aggregate(results)
     walls = [r["reply"]["wall_s"] for r in rows]

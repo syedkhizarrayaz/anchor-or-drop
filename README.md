@@ -1,18 +1,71 @@
 # Anchor-or-Drop
 
-Source-grounded extraction and Basel event-type classification of operational-risk
-loss narratives with small local language models.
+Source-grounded extraction and Basel event-type classification of operational-risk loss
+narratives with small local language models.
 
-GRAD501 Graduate Seminar, Istanbul Okan University, Fall 2026-27. Author: Syed Khizar Rayaz.
+Code, data and raw model replies for a study written for the GRAD501 Graduate Seminar,
+Istanbul Okan University, Fall 2026-27. Author: Syed Khizar Rayaz.
 
-This folder holds everything needed to reproduce the numbers in the report: the data
-generator, the anchor-or-drop rule, the scorer, the supervised baseline and the scripts
-that call the local models.
+## The question
 
-## Status and first results (16 November 2026)
+A bank records every operational loss event: when it happened, when it was found, how much
+was lost and recovered, in which business line, why, and which of the seven Basel Level-1
+event types it belongs to. What staff write is a short paragraph of free text. A language
+model can fill the record from it, but in a regulated register an invented value is worse
+than an empty field, and loss data cannot leave the bank, so the model has to be small and
+local.
 
-Finished: generator, rule, scorer, baseline, unit tests, real-data corpus (110 notices, not yet labelled) and
-a pilot run with one model. The four-model sweep is scheduled for 21 November to 5 December.
+**Anchor-or-drop** is a rule for that situation. The model must give, for every value, a
+quote from the narrative that supports it. The value is kept only if the quote appears in
+the narrative word for word. Everything else is dropped and goes back to a person.
+
+    narrative   "... Gross loss booked: USD 125,000. The approved limit for the unit is USD 250,000."
+
+    model       gross_loss_amount = 125000, quote = "Gross loss booked: USD 125,000"   -> kept
+    model       gross_loss_amount = 250000, quote = "loss of USD 250,000"              -> dropped
+
+The study measures what this rule gains and what it costs:
+
+1. How accurately do small local models extract loss-event fields and classify the event type?
+2. What does anchor-or-drop gain in precision and lose in recall?
+3. How do schema-constrained output, model size and sampling temperature change that trade-off?
+
+## Results
+
+<!-- results:start -->
+Models with all eight settings finished: Qwen2.5 3B, Gemma 3 4B. Seeds run: 42. Held-out narratives per setting: 56.
+Still running: Qwen2.5 7B.
+
+**Field extraction, schema-constrained output, temperature 0**
+
+| Model | Rule | Precision | Recall | F1 | Invented | Unstated filled | Dropped |
+|---|---|---|---|---|---|---|---|
+| Qwen2.5 3B | off | 0.86 | 0.89 | 0.87 | 1.2% | 14.5% |  |
+| Qwen2.5 3B | quotes only | 0.91 | 0.77 | 0.84 | 0.7% | 9.6% |  |
+| Qwen2.5 3B | on | 0.92 | 0.76 | 0.83 | 0.7% | 7.2% | 2.4% |
+| Gemma 3 4B | off | 0.78 | 0.84 | 0.81 | 0.0% | 30.1% |  |
+| Gemma 3 4B | quotes only | 0.80 | 0.84 | 0.82 | 0.0% | 24.1% |  |
+| Gemma 3 4B | on | 0.84 | 0.70 | 0.77 | 0.0% | 15.7% | 20.1% |
+
+Rule: off = plain values; quotes only = quotes requested, rule not applied; on = rule applied. Invented = dates and amounts not written anywhere in the narrative, share of those emitted. Unstated filled = share of fields the narrative does not state that received a value.
+
+**What the rule drops, by output format (both temperatures)**
+
+| Model | Dropped, free-form | Dropped, schema | Dropped values that were correct, schema | Schema failures, free-form, rule off |
+|---|---|---|---|---|
+| Qwen2.5 3B | 9.3% | 3.9% | 70.0% | 9.8% |
+| Gemma 3 4B | 100.0% | 22.3% | 64.8% | 27.7% |
+
+**Event type (macro-F1 on held-out scenarios) and time per narrative**
+
+| System | Macro-F1, rule off | Macro-F1, rule on | Median seconds, rule off | Median seconds, rule on |
+|---|---|---|---|---|
+| TF-IDF + linear SVM | 0.62 | | | |
+| TF-IDF + naive Bayes | 0.53 | | | |
+| Qwen2.5 3B | 0.73 | 0.66 | 16 | 28 |
+| Gemma 3 4B | 0.70 | 0.70 | 29 | 42 |
+
+Macro-F1 of the models is the mean of the four format and temperature settings. Seconds are for schema-constrained output on a laptop CPU.
 
 **Baseline, event-type macro-F1, mean over three seeds**
 
@@ -21,31 +74,64 @@ a pilot run with one model. The four-model sweep is scheduled for 21 November to
 | TF-IDF + linear SVM | 0.999 | 0.614 |
 | TF-IDF + naive Bayes | 0.994 | 0.474 |
 
-**Pilot: qwen2.5 3B (Q4_K_M), seed 42, 28 held-out narratives, 224 calls on CPU**
+Per-setting tables are in `results/tables/`, raw replies in `results/runs/`.
+<!-- results:end -->
 
-| Format | Rule | Temp. | P | R | F1 | Invented | Unstated filled | Dropped | Event-type F1 | Schema failures |
-|---|---|---|---|---|---|---|---|---|---|---|
-| free | off | 0 | 0.86 | 0.89 | 0.87 | 0.0% | 13.3% | - | 0.63 | 11% |
-| free | off | 0.7 | 0.84 | 0.87 | 0.85 | 0.0% | 13.3% | - | 0.62 | 14% |
-| free | on | 0 | 0.91 | 0.73 | 0.81 | 0.0% | 8.9% | 6.4% | 0.55 | 43% |
-| free | on | 0.7 | 0.92 | 0.60 | 0.73 | 0.0% | 4.4% | 14.3% | 0.52 | 50% |
-| schema | off | 0 | 0.87 | 0.90 | 0.89 | 0.0% | 13.3% | - | 0.68 | 0% |
-| schema | off | 0.7 | 0.86 | 0.89 | 0.87 | 0.0% | 13.3% | - | 0.66 | 0% |
-| schema | on | 0 | 0.92 | 0.77 | 0.84 | 0.0% | 8.9% | 2.4% | 0.56 | 0% |
-| schema | on | 0.7 | 0.94 | 0.74 | 0.83 | 0.0% | 4.4% | 5.0% | 0.52 | 0% |
+## What is in this repository
 
-Invented = dates and amounts not written anywhere in the narrative. These are pilot numbers from one model,
-one seed and 28 narratives. They show that the pipeline runs end to end, nothing more.
+    aod/taxonomy.py     Basel event types, business lines, departments, field list
+    aod/scenarios.py    42 scenarios (6 per event type, 2 of each held out)
+    aod/generator.py    seeded template generator and the evaluation subset
+    aod/prompts.py      the two prompt families and their JSON schemas
+    aod/llm.py          Ollama client (standard library only)
+    aod/parse.py        reads a model reply, records schema problems
+    aod/anchor.py       the anchor-or-drop rule
+    aod/normalise.py    dates, amounts, currencies, labels, text overlap
+    aod/evaluate.py     all metrics
+    aod/config.py       seeds, sizes, models, the 2 x 2 x 2 settings grid
+    scripts/            command-line entry points (see Run order)
+    tests/              19 unit tests on the generator, the rule and the scorer
+    data/synthetic/     generated narratives and the data card with file hashes
+    data/real/          regulator notices, label sheets, labelling guide, labelled test set
+    results/            raw replies (runs/), scores, tables, figures
 
-## What the study measures
+## Setup
 
-A bank loss narrative is a short free-text note. The task is to fill a loss-event record
-from it: event date, discovery date, gross loss, currency, recovery, business line, cause
-(seven extracted fields) and the Basel Level-1 event type (one classified field).
+Python 3.12 or later and, for the model runs, a local [Ollama](https://ollama.com) server.
 
-The anchor-or-drop rule keeps an extracted value only if the model also gives a quote
-that appears word for word in the narrative. Everything else is dropped. The study
-measures what the rule gains (fewer invented values) and what it costs (dropped values).
+    python -m venv .venv
+    .venv\Scripts\python -m pip install -r requirements.txt
+    ollama pull qwen2.5:3b
+    ollama pull gemma3:4b
+    ollama pull qwen2.5:7b
+    ollama pull llama3.1:8b
+
+The scores can be recomputed without Ollama and without the models: the raw replies are
+stored, and `scripts/summarise.py` only reads them.
+
+## Run order
+
+    python scripts/make_data.py                      # 3 x 600 narratives, data card
+    python scripts/check_data_hashes.py              # the seeds reproduce the stored files
+    python -m unittest discover -s tests             # 19 checks on data, rule and scorer
+    python scripts/run_baseline.py                   # TF-IDF + SVM / naive Bayes
+    python scripts/run_llm.py --model qwen2.5:3b     # all 8 settings, 3 seeds (resumable)
+    python scripts/summarise.py --tag main           # tables and figures in results/
+    python scripts/update_readme.py                  # refresh the results section above
+
+A model run can be stopped and started again. Finished narratives are skipped, and a call
+that failed is not stored, so it is tried again.
+
+Real-data subset (public FCA and OCC enforcement notices):
+
+    python scripts/build_real_subset.py              # notice texts from the stored regulator pages
+    python scripts/make_hand_sheet.py                # empty sheet data/real/hand_labels.xlsx
+    # label every row of hand_labels.xlsx by hand, following data/real/Labelling_Guide.pdf
+    python scripts/prelabel_real.py                  # second opinion: labels by an AI assistant
+    python scripts/compare_labels.py                 # agreement per field, list of disagreements
+    python scripts/import_real_labels.py             # checks the labels, writes the test set
+    python scripts/run_llm.py --model qwen2.5:3b --dataset real --seeds 42 --settings fmt-schema_anc-off_t-0 fmt-schema_anc-on_t-0
+    python scripts/summarise.py --tag real
 
 ## Reproducibility
 
@@ -60,67 +146,19 @@ Every random draw is seeded. The three study seeds are **42, 7 and 2026**.
 | Model sampling (temperature 0.7) | Ollama option `seed` = data seed |
 
 `data/synthetic/data_card.json` stores the SHA-256 of each generated file. Running
-`scripts/make_data.py` again gives byte-identical files. Each model run stores the model
-digest, quantisation, Ollama version, prompt hash, seed and setting in `run_meta.json`
-and next to every reply.
+`scripts/make_data.py` again gives byte-identical files, and `scripts/check_data_hashes.py`
+checks this. Each model run stores the model digest, quantisation, Ollama version, prompt
+hash, seed and setting in `run_meta.json` and next to every reply.
 
-No language model is used to write any test narrative. No employer or client data is used.
-
-## Setup
-
-Python 3.12 or later and, for the model runs, a local [Ollama](https://ollama.com) server.
-
-    python -m venv .venv
-    .venv\Scripts\python -m pip install -r requirements.txt
-    ollama pull qwen2.5:3b
-    ollama pull qwen2.5:7b
-    ollama pull llama3.1:8b
-    ollama pull gemma3:4b
-
-## Run order
-
-    python scripts/make_data.py                      # 3 x 600 narratives, data card
-    python scripts/check_data_hashes.py              # the seeds reproduce the stored files
-    python -m unittest discover -s tests             # 19 checks on data, rule and scorer
-    python scripts/run_baseline.py                   # TF-IDF + SVM / naive Bayes
-    python scripts/run_llm.py --model qwen2.5:3b     # all 8 settings, 3 seeds (resumable)
-    python scripts/summarise.py --tag main           # tables and figures in results/
-
-Real-data subset (public FCA and OCC enforcement notices):
-
-    python scripts/build_real_subset.py              # text units + annotation sheet
-    python scripts/prelabel_real.py                  # AI-assisted pre-labels (proposals, marked as such)
-    # check every row of data/real/annotation_sheet.xlsx against Labelling_Guide.pdf,
-    # correct it where needed and put Y in the column author_checked
-    python scripts/import_real_labels.py             # checks the labels, writes the test set
-    python scripts/run_llm.py --model qwen2.5:3b --dataset real
-    python scripts/summarise.py --tag real
-
-## Layout
-
-    aod/taxonomy.py     Basel event types, business lines, departments, field list
-    aod/scenarios.py    42 scenarios (6 per event type, 2 of each held out)
-    aod/generator.py    seeded template generator and the evaluation subset
-    aod/prompts.py      the two prompt families and their JSON schemas
-    aod/llm.py          Ollama client (standard library only)
-    aod/parse.py        reads a model reply, records schema problems
-    aod/anchor.py       the anchor-or-drop rule
-    aod/normalise.py    dates, amounts, currencies, labels, text overlap
-    aod/evaluate.py     all metrics
-    aod/config.py       seeds, sizes, models, the 2 x 2 x 2 settings grid
-    scripts/            command-line entry points
-    tests/              unit tests
-    data/synthetic/     generated narratives and data card
-    data/real/          regulator text, annotation sheet, labelled test set
-    results/            raw replies (runs/), scores, tables, figures, logs
+No language model wrote any test narrative. No employer or client data is used.
 
 ## Data
 
-`scripts/make_data.py` writes 600 narratives per seed (1,800 in total), balanced over the
-seven event types. Each narrative is assembled from sentence templates. Amounts,
-currencies, dates, departments, causes, abbreviations, distractor figures and the fields
-that are deliberately left out are all drawn from the seeded generator, so the answer key
-is exact.
+**Synthetic narratives.** `scripts/make_data.py` writes 600 narratives per seed (1,800 in
+total), balanced over the seven event types. Each narrative is assembled from sentence
+templates. Amounts, currencies, dates, departments, causes, abbreviations, distractor
+figures and the fields that are deliberately left out are all drawn from the seeded
+generator, so the answer key is exact.
 
 * **Distractors.** A narrative may also mention an approved limit, an estimated exposure,
   an earlier loss, an insurance deductible, a ticket number, the date it was logged, the
@@ -131,7 +169,15 @@ is exact.
   the Basel business line. The line has to be inferred.
 * **Held-out scenarios.** Two of the six scenarios of every event type never appear in
   the training split. The baseline is tested on them, and the model runs use a stratified
-  sample of them (`EVAL_PER_TYPE` per event type and seed), because the machine has no GPU.
+  sample of them (eight per event type and seed, 56 narratives per seed), because the
+  machine has no GPU.
+
+**Real notices.** 110 public enforcement notices: 88 rows of the FCA fines tables for 2022
+to 2025 and 22 OCC news releases from 2020 to 2025. Each text is the regulator's own short
+summary. `data/real/Labelling_Guide.pdf` fixes how every field is decided from the text
+alone. `data/real/label_report.json` records which sheet the test set was built from and
+who made the labels, and `scripts/import_real_labels.py` rejects any label whose date or
+amount is not written in the text.
 
 ## Settings
 
@@ -167,7 +213,8 @@ value. The currency is not scored when the narrative states no loss amount.
 
 The rule is applied in its strict form (spacing and letter case forgiven, nothing else).
 The scorer also records whether a dropped quote would have passed a lenient matcher that
-strips wrapping quotation marks and trailing punctuation.
+strips wrapping quotation marks and trailing punctuation, and whether a kept quote
+actually contains the value it is meant to support.
 
 ## Baseline
 
@@ -177,4 +224,17 @@ Two evaluations: held-out scenarios, and 5-fold cross-validation with shared sce
 
 ## Hardware used
 
-Intel Core i5-1235U, 16 GB RAM, no GPU. Models run on CPU through Ollama.
+Intel Core i5-1235U, 16 GB RAM, no GPU. Models run on CPU through Ollama with 4-bit
+quantisation (Q4_K_M).
+
+## Limits
+
+The narratives are synthetic and templated, so they are tidier than what bank staff write.
+The model runs use 56 held-out narratives per seed. Each prompt family has one prompt and
+it was not tuned. The models have at most 8 billion parameters.
+
+## Citation and licence
+
+Citation data is in `CITATION.cff`. The code is released under the MIT licence (`LICENSE`).
+The FCA texts are reused under the Open Government Licence v3.0. The OCC texts are works of
+the United States Government.

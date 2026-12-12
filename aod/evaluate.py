@@ -163,6 +163,8 @@ def aggregate(results):
                 c[f]["quote_words"] += row.get("quote_words", 0)
                 c[f]["kept_numeric_date"] += "value_not_in_quote" in row
                 c[f]["value_not_in_quote"] += row.get("value_not_in_quote", False)
+                c[f]["value_not_in_quote_correct"] += (row.get("value_not_in_quote", False)
+                                                       and row.get("proposed_correct", False))
     per_field = {}
     tot = defaultdict(int)
     for f in EXTRACT_FIELDS:
@@ -204,6 +206,7 @@ def aggregate(results):
             "dropped_correct_share": tot["dropped_correct"] / tot["dropped"] if tot["dropped"] else 0.0,
             "mean_quote_words": tot["quote_words"] / tot["proposed"],
             "kept_value_not_in_quote": int(tot["value_not_in_quote"]),
+            "kept_value_not_in_quote_correct": int(tot["value_not_in_quote_correct"]),
             "kept_value_not_in_quote_rate": (tot["value_not_in_quote"] / tot["kept_numeric_date"]
                                              if tot["kept_numeric_date"] else 0.0),
         })
