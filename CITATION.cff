@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Anchor-or-Drop: Source-Grounded Extraction and Basel Event-Type Classification of Operational-Risk Loss Narratives with Small Local Language Models"
+type: software
+authors:
+  - family-names: Rayaz
+    given-names: Syed Khizar
+    affiliation: "Istanbul Okan University, Institute of Graduate Studies"
+date-released: 2026-11-16
+license: MIT
+keywords:
+  - operational risk
+  - information extraction
+  - small language models
+  - hallucination
+  - grounded generation

@@ -1,0 +1,114 @@
+"""Read the hand-labelled sheet and write the real-data test set.
+
+    python scripts/import_real_labels.py
+
+Input : data/real/annotation_sheet.xlsx (filled in by hand)
+Output: data/real/real_labelled.jsonl   same record layout as the synthetic data
+        data/real/label_report.json     counts and every problem found
+
+A row counts as labelled once its event_type is filled in. Rows marked
+exclude = Y are skipped. Problems are reported, never silently fixed.
+"""
+import json
+import os
+import sys
+from collections import Counter
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+from openpyxl import load_workbook
+
+from aod import config
+from aod.normalise import (dates_in_text, norm_currency, norm_label, numbers_in_text, parse_amount,
+                           parse_date, text_in_source)
+from aod.taxonomy import BUSINESS_LINES, EVENT_TYPES
+
+
+def cell(v):
+    if v is None:
+        return None
+    s = str(v).strip()
+    return s or None
+
+
+def main():
+    path = os.path.join(config.REAL_DIR, "annotation_sheet.xlsx")
+    ws = load_workbook(path, data_only=True)["labels"]
+    header = [c.value for c in ws[1]]
+    out, problems, skipped, unlabelled = [], [], 0, 0
+    for row in ws.iter_rows(min_row=2, values_only=True):
+        r = dict(zip(header, row))
+        if not r.get("id"):
+            continue
+        if cell(r.get("exclude")):
+            skipped += 1
+            continue
+        et_raw = cell(r.get("event_type"))
+        if et_raw is None:
+            unlabelled += 1
+            continue
+        rid, text = r["id"], r["text"]
+        gold = {"event_date": None, "discovery_date": None, "gross_loss_amount": None, "currency": None,
+                "recovery_amount": None, "business_line": None, "cause": None, "event_type": None}
+        gold["event_type"] = norm_label(et_raw, EVENT_TYPES)
+        if gold["event_type"] is None:
+            problems.append([rid, "event_type not in the list: %r" % et_raw])
+            continue
+        for f in ("event_date", "discovery_date"):
+            raw = r.get(f)
+            if hasattr(raw, "isoformat"):
+                raw = raw.isoformat()[:10]
+            raw = cell(raw)
+            if raw:
+                gold[f] = parse_date(raw)
+                if gold[f] is None:
+                    problems.append([rid, "%s is not a date: %r" % (f, raw)])
+                elif gold[f] not in dates_in_text(text):
+                    problems.append([rid, "%s %s is not written in the text" % (f, gold[f])])
+        for f in ("gross_loss_amount", "recovery_amount"):
+            raw = cell(r.get(f))
+            if raw:
+                gold[f] = parse_amount(raw)
+                if gold[f] is None:
+                    problems.append([rid, "%s is not a number: %r" % (f, raw)])
+                elif not any(abs(gold[f] - n) < 0.5 for n in numbers_in_text(text)):
+                    problems.append([rid, "%s %s is not written in the text" % (f, raw)])
+        raw = cell(r.get("currency"))
+        if raw:
+            gold["currency"] = norm_currency(raw)
+            if gold["currency"] is None:
+                problems.append([rid, "currency not recognised: %r" % raw])
+        raw = cell(r.get("business_line"))
+        if raw:
+            gold["business_line"] = norm_label(raw, BUSINESS_LINES)
+            if gold["business_line"] is None:
+                problems.append([rid, "business_line not in the list: %r" % raw])
+        raw = cell(r.get("cause"))
+        if raw:
+            gold["cause"] = raw
+            if not text_in_source(raw, text):
+                problems.append([rid, "cause is not a word-for-word span of the text"])
+        out.append({"id": rid, "seed": None, "scenario": r["regulator"], "split": "real", "text": text,
+                    "gold": gold, "notes": cell(r.get("labeller_notes")),
+                    "label_source": cell(r.get("label_source")) or "author",
+                    "confidence": cell(r.get("confidence")),
+                    "author_checked": bool(cell(r.get("author_checked")))})
+    config.write_jsonl(os.path.join(config.REAL_DIR, "real_labelled.jsonl"), out)
+    report = {
+        "labelled": len(out), "excluded": skipped, "not_yet_labelled": unlabelled,
+        "label_sources": dict(Counter(x["label_source"] for x in out)),
+        "checked_by_author": sum(x["author_checked"] for x in out),
+        "confidence": dict(Counter(x["confidence"] or "(none)" for x in out)),
+        "event_types": dict(Counter(x["gold"]["event_type"] for x in out)),
+        "business_lines": dict(Counter(x["gold"]["business_line"] or "(not stated)" for x in out)),
+        "problems": problems,
+    }
+    with open(os.path.join(config.REAL_DIR, "label_report.json"), "w", encoding="utf-8") as fh:
+        json.dump(report, fh, indent=2)
+    print("labelled %d, excluded %d, not yet labelled %d, problems %d" % (len(out), skipped, unlabelled, len(problems)))
+    for p in problems[:30]:
+        print("  ", p[0], "-", p[1])
+
+
+if __name__ == "__main__":
+    main()

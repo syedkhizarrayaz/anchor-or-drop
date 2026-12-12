@@ -1,0 +1,2917 @@
+{
+  "tag": "main",
+  "models": {
+    "qwen2.5:3b": {
+      "meta": {
+        "model": {
+          "model": "qwen2.5:3b",
+          "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+          "size_bytes": 1929912432,
+          "parameter_size": "3.1B",
+          "quantization": "Q4_K_M",
+          "family": "qwen2"
+        },
+        "ollama_version": "0.40.16",
+        "seeds": [
+          42
+        ],
+        "per_type": 4,
+        "num_predict": 400,
+        "num_ctx": 2048,
+        "settings": [
+          {
+            "id": "fmt-free_anc-off_t-0",
+            "format": "free",
+            "anchor": "off",
+            "temperature": 0.0,
+            "prompt_hash": "cf79dace35fd2916"
+          },
+          {
+            "id": "fmt-free_anc-off_t-0.7",
+            "format": "free",
+            "anchor": "off",
+            "temperature": 0.7,
+            "prompt_hash": "cf79dace35fd2916"
+          },
+          {
+            "id": "fmt-free_anc-on_t-0",
+            "format": "free",
+            "anchor": "on",
+            "temperature": 0.0,
+            "prompt_hash": "ed08527c423cfe10"
+          },
+          {
+            "id": "fmt-free_anc-on_t-0.7",
+            "format": "free",
+            "anchor": "on",
+            "temperature": 0.7,
+            "prompt_hash": "ed08527c423cfe10"
+          },
+          {
+            "id": "fmt-schema_anc-off_t-0",
+            "format": "schema",
+            "anchor": "off",
+            "temperature": 0.0,
+            "prompt_hash": "f8775bcf31a035de"
+          },
+          {
+            "id": "fmt-schema_anc-off_t-0.7",
+            "format": "schema",
+            "anchor": "off",
+            "temperature": 0.7,
+            "prompt_hash": "f8775bcf31a035de"
+          },
+          {
+            "id": "fmt-schema_anc-on_t-0",
+            "format": "schema",
+            "anchor": "on",
+            "temperature": 0.0,
+            "prompt_hash": "578b16c9d8d5fbd6"
+          },
+          {
+            "id": "fmt-schema_anc-on_t-0.7",
+            "format": "schema",
+            "anchor": "on",
+            "temperature": 0.7,
+            "prompt_hash": "578b16c9d8d5fbd6"
+          }
+        ],
+        "started": "2026-11-16T02:24:54"
+      },
+      "settings": {
+        "fmt-free_anc-off_t-0|off": {
+          "format": "free",
+          "anchor_arm": "off",
+          "temperature": 0.0,
+          "seeds": [
+            42
+          ],
+          "n_total": 28,
+          "mean": {
+            "precision": {
+              "mean": 0.8552631578947368,
+              "sd": null
+            },
+            "recall": {
+              "mean": 0.8904109589041096,
+              "sd": null
+            },
+            "f1": {
+              "mean": 0.8724832214765101,
+              "sd": null
+            },
+            "hallucination_rate": {
+              "mean": 0.0,
+              "sd": null
+            },
+            "false_fill_rate": {
+              "mean": 0.13333333333333333,
+              "sd": null
+            },
+            "drop_rate": {
+              "mean": null,
+              "sd": null
+            },
+            "dropped_correct_share": {
+              "mean": null,
+              "sd": null
+            },
+            "event_type_macro_f1": {
+              "mean": 0.6325396825396826,
+              "sd": null
+            },
+            "event_type_accuracy": {
+              "mean": 0.6428571428571429,
+              "sd": null
+            },
+            "schema_failure_rate": {
+              "mean": 0.10714285714285714,
+              "sd": null
+            },
+            "unparsed_rate": {
+              "mean": 0.0,
+              "sd": null
+            },
+            "mean_quote_words": {
+              "mean": null,
+              "sd": null
+            },
+            "kept_value_not_in_quote_rate": {
+              "mean": null,
+              "sd": null
+            },
+            "sec_per_narrative": {
+              "mean": 17.631,
+              "sd": null
+            },
+            "output_tokens": {
+              "mean": 96.03571428571429,
+              "sd": null
+            }
+          },
+          "per_seed": {
+            "42": {
+              "n": 28,
+              "precision": 0.8552631578947368,
+              "recall": 0.8904109589041096,
+              "f1": 0.8724832214765101,
+              "emitted": 152,
+              "correct": 130,
+              "gold_has": 146,
+              "hallucination_rate": 0.0,
+              "hallucinated_values": 0,
+              "numeric_date_emitted": 77,
+              "false_fill_rate": 0.13333333333333333,
+              "false_fills": 6,
+              "gold_null_slots": 45,
+              "event_type_accuracy": 0.6428571428571429,
+              "event_type_macro_f1": 0.6325396825396826,
+              "event_type_support": {
+                "Internal Fraud": 4,
+                "External Fraud": 4,
+                "Employment Practices and Workplace Safety": 4,
+                "Clients, Products and Business Practices": 4,
+                "Damage to Physical Assets": 4,
+                "Business Disruption and System Failures": 4,
+                "Execution, Delivery and Process Management": 4
+              },
+              "schema_failure_rate": 0.10714285714285714,
+              "unparsed_rate": 0.0,
+              "per_field": {
+                "event_date": {
+                  "precision": 0.96,
+                  "recall": 1.0,
+                  "f1": 0.9795918367346939,
+                  "gold_has": 24,
+                  "gold_null": 4,
+                  "emitted": 25,
+                  "correct": 24,
+                  "false_fill": 1,
+                  "unsupported": 0
+                },
+                "discovery_date": {
+                  "precision": 0.8888888888888888,
+                  "recall": 1.0,
+                  "f1": 0.9411764705882353,
+                  "gold_has": 16,
+                  "gold_null": 12,
+                  "emitted": 18,
+                  "correct": 16,
+                  "false_fill": 2,
+                  "unsupported": 0
+                },
+                "gross_loss_amount": {
+                  "precision": 0.9565217391304348,
+                  "recall": 0.9565217391304348,
+                  "f1": 0.9565217391304348,
+                  "gold_has": 23,
+                  "gold_null": 5,
+                  "emitted": 23,
+                  "correct": 22,
+                  "false_fill": 0,
+                  "unsupported": 0
+                },
+                "currency": {
+                  "precision": 1.0,
+                  "recall": 1.0,
+                  "f1": 1.0,
+                  "gold_has": 23,
+                  "gold_null": 0,
+                  "emitted": 23,
+                  "correct": 23,
+                  "false_fill": 0
+                },
+                "recovery_amount": {
+                  "precision": 1.0,
+                  "recall": 1.0,
+                  "f1": 1.0,
+                  "gold_has": 11,
+                  "gold_null": 17,
+                  "emitted": 11,
+                  "correct": 11,
+                  "false_fill": 0,
+                  "unsupported": 0
+                },
+                "business_line": {
+                  "precision": 0.38461538461538464,
+                  "recall": 0.4166666666666667,
+                  "f1": 0.4,
+                  "gold_has": 24,
+                  "gold_null": 4,
+                  "emitted": 26,
+                  "correct": 10,
+                  "false_fill": 2
+                },
+                "cause": {
+                  "precision": 0.9230769230769231,
+                  "recall": 0.96,
+                  "f1": 0.9411764705882353,
+                  "gold_has": 25,
+                  "gold_null": 3,
+                  "emitted": 26,
+                  "correct": 24,
+                  "false_fill": 1
+                }
+              },
+              "sec_per_narrative": 17.631,
+              "sec_mean": 17.271642857142858,
+              "output_tokens": 96.03571428571429,
+              "errors": 0,
+              "truncated": 0
+            }
+          }
+        },
+        "fmt-free_anc-off_t-0.7|off": {
+          "format": "free",
+          "anchor_arm": "off",
+          "temperature": 0.7,
+          "seeds": [
+            42
+          ],
+          "n_total": 28,
+          "mean": {
+            "precision": {
+              "mean": 0.8355263157894737,
+              "sd": null
+            },
+            "recall": {
+              "mean": 0.8698630136986302,
+              "sd": null
+            },
+            "f1": {
+              "mean": 0.8523489932885906,
+              "sd": null
+            },
+            "hallucination_rate": {
+              "mean": 0.0,
+              "sd": null
+            },
+            "false_fill_rate": {
+              "mean": 0.13333333333333333,
+              "sd": null
+            },
+            "drop_rate": {
+              "mean": null,
+              "sd": null
+            },
+            "dropped_correct_share": {
+              "mean": null,
+              "sd": null
+            },
+            "event_type_macro_f1": {
+              "mean": 0.6220366934652649,
+              "sd": null
+            },
+            "event_type_accuracy": {
+              "mean": 0.6785714285714286,
+              "sd": null
+            },
+            "schema_failure_rate": {
+              "mean": 0.14285714285714285,
+              "sd": null
+            },
+            "unparsed_rate": {
+              "mean": 0.0,
+              "sd": null
+            },
+            "mean_quote_words": {
+              "mean": null,
+              "sd": null
+            },
+            "kept_value_not_in_quote_rate": {
+              "mean": null,
+              "sd": null
+            },
+            "sec_per_narrative": {
+              "mean": 16.846,
+              "sd": null
+            },
+            "output_tokens": {
+              "mean": 96.14285714285714,
+              "sd": null
+            }
+          },
+          "per_seed": {
+            "42": {
+              "n": 28,
+              "precision": 0.8355263157894737,
+              "recall": 0.8698630136986302,
+              "f1": 0.8523489932885906,
+              "emitted": 152,
+              "correct": 127,
+              "gold_has": 146,
+              "hallucination_rate": 0.0,
+              "hallucinated_values": 0,
+              "numeric_date_emitted": 77,
+              "false_fill_rate": 0.13333333333333333,
+              "false_fills": 6,
+              "gold_null_slots": 45,
+              "event_type_accuracy": 0.6785714285714286,
+              "event_type_macro_f1": 0.6220366934652649,
+              "event_type_support": {
+                "Internal Fraud": 4,
+                "External Fraud": 4,
+                "Employment Practices and Workplace Safety": 4,
+                "Clients, Products and Business Practices": 4,
+                "Damage to Physical Assets": 4,
+                "Business Disruption and System Failures": 4,
+                "Execution, Delivery and Process Management": 4
+              },
+              "schema_failure_rate": 0.14285714285714285,
+              "unparsed_rate": 0.0,
+              "per_field": {
+                "event_date": {
+                  "precision": 0.96,
+                  "recall": 1.0,
+                  "f1": 0.9795918367346939,
+                  "gold_has": 24,
+                  "gold_null": 4,
+                  "emitted": 25,
+                  "correct": 24,
+                  "false_fill": 1,
+                  "unsupported": 0
+                },
+                "discovery_date": {
+                  "precision": 0.8888888888888888,
+                  "recall": 1.0,
+                  "f1": 0.9411764705882353,
+                  "gold_has": 16,
+                  "gold_null": 12,
+                  "emitted": 18,
+                  "correct": 16,
+                  "false_fill": 2,
+                  "unsupported": 0
+                },
+                "gross_loss_amount": {
+                  "precision": 0.9565217391304348,
+                  "recall": 0.9565217391304348,
+                  "f1": 0.9565217391304348,
+                  "gold_has": 23,
+                  "gold_null": 5,
+                  "emitted": 23,
+                  "correct": 22,
+                  "false_fill": 0,
+                  "unsupported": 0
+                },
+                "currency": {
+                  "precision": 1.0,
+                  "recall": 1.0,
+                  "f1": 1.0,
+                  "gold_has": 23,
+                  "gold_null": 0,
+                  "emitted": 23,
+                  "correct": 23,
+                  "false_fill": 0
+                },
+                "recovery_amount": {
+                  "precision": 1.0,
+                  "recall": 1.0,
+                  "f1": 1.0,
+                  "gold_has": 11,
+                  "gold_null": 17,
+                  "emitted": 11,
+                  "correct": 11,
+                  "false_fill": 0,
+                  "unsupported": 0
+                },
+                "business_line": {
+                  "precision": 0.3076923076923077,
+                  "recall": 0.3333333333333333,
+                  "f1": 0.32,
+                  "gold_has": 24,
+                  "gold_null": 4,
+                  "emitted": 26,
+                  "correct": 8,
+                  "false_fill": 2
+                },
+                "cause": {
+                  "precision": 0.8846153846153846,
+                  "recall": 0.92,
+                  "f1": 0.9019607843137256,
+                  "gold_has": 25,
+                  "gold_null": 3,
+                  "emitted": 26,
+                  "correct": 23,
+                  "false_fill": 1
+                }
+              },
+              "sec_per_narrative": 16.846,
+              "sec_mean": 16.839535714285713,
+              "output_tokens": 96.14285714285714,
+              "errors": 0,
+              "truncated": 0
+            }
+          }
+        },
+        "fmt-free_anc-on_t-0|on": {
+          "format": "free",
+          "anchor_arm": "on",
+          "temperature": 0.0,
+          "seeds": [
+            42
+          ],
+          "n_total": 28,
+          "mean": {
+            "precision": {
+              "mean": 0.905982905982906,
+              "sd": null
+            },
+            "recall": {
+              "mean": 0.726027397260274,
+              "sd": null
+            },
+            "f1": {
+              "mean": 0.806083650190114,
+              "sd": null
+            },
+            "hallucination_rate": {
+              "mean": 0.0,
+              "sd": null
+            },
+            "false_fill_rate": {
+              "mean": 0.08888888888888889,
+              "sd": null
+            },
+            "drop_rate": {
+              "mean": 0.064,
+              "sd": null
+            },
+            "dropped_correct_share": {
+              "mean": 0.75,
+              "sd": null
+            },
+            "event_type_macro_f1": {
+              "mean": 0.5534798534798535,
+              "sd": null
+            },
+            "event_type_accuracy": {
+              "mean": 0.5714285714285714,
+              "sd": null
+            },
+            "schema_failure_rate": {
+              "mean": 0.42857142857142855,
+              "sd": null
+            },
+            "unparsed_rate": {
+              "mean": 0.0,
+              "sd": null
+            },
+            "mean_quote_words": {
+              "mean": 6.824,
+              "sd": null
+            },
+            "kept_value_not_in_quote_rate": {
+              "mean": 0.06153846153846154,
+              "sd": null
+            },
+            "sec_per_narrative": {
+              "mean": 29.1505,
+              "sd": null
+            },
+            "output_tokens": {
+              "mean": 195.53571428571428,
+              "sd": null
+            }
+          },
+          "per_seed": {
+            "42": {
+              "n": 28,
+              "precision": 0.905982905982906,
+              "recall": 0.726027397260274,
+              "f1": 0.806083650190114,
+              "emitted": 117,
+              "correct": 106,
+              "gold_has": 146,
+              "hallucination_rate": 0.0,
+              "hallucinated_values": 0,
+              "numeric_date_emitted": 65,
+              "false_fill_rate": 0.08888888888888889,
+              "false_fills": 4,
+              "gold_null_slots": 45,
+              "event_type_accuracy": 0.5714285714285714,
+              "event_type_macro_f1": 0.5534798534798535,
+              "event_type_support": {
+                "Internal Fraud": 4,
+                "External Fraud": 4,
+                "Employment Practices and Workplace Safety": 4,
+                "Clients, Products and Business Practices": 4,
+                "Damage to Physical Assets": 4,
+                "Business Disruption and System Failures": 4,
+                "Execution, Delivery and Process Management": 4
+              },
+              "schema_failure_rate": 0.42857142857142855,
+              "unparsed_rate": 0.0,
+              "per_field": {
+                "event_date": {
+                  "precision": 1.0,
+                  "recall": 0.5416666666666666,
+                  "f1": 0.7027027027027027,
+                  "gold_has": 24,
+                  "gold_null": 4,
+                  "emitted": 13,
+                  "correct": 13,
+                  "false_fill": 0,
+                  "unsupported": 0,
+                  "proposed": 13,
+                  "dropped": 0,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 0,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 0,
+                  "kept": 13,
+                  "quote_words": 237,
+                  "kept_numeric_date": 13,
+                  "value_not_in_quote": 0
+                },
+                "discovery_date": {
+                  "precision": 0.7894736842105263,
+                  "recall": 0.9375,
+                  "f1": 0.8571428571428572,
+                  "gold_has": 16,
+                  "gold_null": 12,
+                  "emitted": 19,
+                  "correct": 15,
+                  "false_fill": 4,
+                  "unsupported": 0,
+                  "proposed": 21,
+                  "dropped": 2,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 2,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 1,
+                  "kept": 19,
+                  "quote_words": 143,
+                  "kept_numeric_date": 19,
+                  "value_not_in_quote": 3
+                },
+                "gross_loss_amount": {
+                  "precision": 0.9545454545454546,
+                  "recall": 0.9130434782608695,
+                  "f1": 0.9333333333333332,
+                  "gold_has": 23,
+                  "gold_null": 5,
+                  "emitted": 22,
+                  "correct": 21,
+                  "false_fill": 0,
+                  "unsupported": 0,
+                  "proposed": 23,
+                  "dropped": 1,
+                  "dropped_no_quote": 1,
+                  "dropped_not_verbatim": 0,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 1,
+                  "kept": 22,
+                  "quote_words": 94,
+                  "kept_numeric_date": 22,
+                  "value_not_in_quote": 0
+                },
+                "currency": {
+                  "precision": 1.0,
+                  "recall": 0.9130434782608695,
+                  "f1": 0.9545454545454545,
+                  "gold_has": 23,
+                  "gold_null": 0,
+                  "emitted": 21,
+                  "correct": 21,
+                  "false_fill": 0,
+                  "proposed": 22,
+                  "dropped": 1,
+                  "dropped_no_quote": 1,
+                  "dropped_not_verbatim": 0,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 1,
+                  "kept": 21,
+                  "quote_words": 72,
+                  "kept_numeric_date": 0,
+                  "value_not_in_quote": 0
+                },
+                "recovery_amount": {
+                  "precision": 1.0,
+                  "recall": 1.0,
+                  "f1": 1.0,
+                  "gold_has": 11,
+                  "gold_null": 17,
+                  "emitted": 11,
+                  "correct": 11,
+                  "false_fill": 0,
+                  "unsupported": 0,
+                  "proposed": 11,
+                  "dropped": 0,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 0,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 0,
+                  "kept": 11,
+                  "quote_words": 48,
+                  "kept_numeric_date": 11,
+                  "value_not_in_quote": 1
+                },
+                "business_line": {
+                  "precision": 0.2857142857142857,
+                  "recall": 0.08333333333333333,
+                  "f1": 0.12903225806451613,
+                  "gold_has": 24,
+                  "gold_null": 4,
+                  "emitted": 7,
+                  "correct": 2,
+                  "false_fill": 0,
+                  "proposed": 10,
+                  "dropped": 3,
+                  "dropped_no_quote": 3,
+                  "dropped_not_verbatim": 0,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 2,
+                  "kept": 7,
+                  "quote_words": 46,
+                  "kept_numeric_date": 0,
+                  "value_not_in_quote": 0
+                },
+                "cause": {
+                  "precision": 0.9583333333333334,
+                  "recall": 0.92,
+                  "f1": 0.9387755102040817,
+                  "gold_has": 25,
+                  "gold_null": 3,
+                  "emitted": 24,
+                  "correct": 23,
+                  "false_fill": 0,
+                  "proposed": 25,
+                  "dropped": 1,
+                  "dropped_no_quote": 1,
+                  "dropped_not_verbatim": 0,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 1,
+                  "kept": 24,
+                  "quote_words": 213,
+                  "kept_numeric_date": 0,
+                  "value_not_in_quote": 0
+                }
+              },
+              "proposed": 125,
+              "dropped": 8,
+              "drop_rate": 0.064,
+              "dropped_no_quote": 6,
+              "dropped_not_verbatim": 2,
+              "dropped_lenient_ok": 0,
+              "dropped_correct": 6,
+              "dropped_correct_share": 0.75,
+              "mean_quote_words": 6.824,
+              "kept_value_not_in_quote": 4,
+              "kept_value_not_in_quote_rate": 0.06153846153846154,
+              "sec_per_narrative": 29.1505,
+              "sec_mean": 29.652214285714287,
+              "output_tokens": 195.53571428571428,
+              "errors": 0,
+              "truncated": 0
+            }
+          }
+        },
+        "fmt-free_anc-on_t-0|quotes_only": {
+          "format": "free",
+          "anchor_arm": "quotes_only",
+          "temperature": 0.0,
+          "seeds": [
+            42
+          ],
+          "n_total": 28,
+          "mean": {
+            "precision": {
+              "mean": 0.896,
+              "sd": null
+            },
+            "recall": {
+              "mean": 0.7671232876712328,
+              "sd": null
+            },
+            "f1": {
+              "mean": 0.8265682656826568,
+              "sd": null
+            },
+            "hallucination_rate": {
+              "mean": 0.0,
+              "sd": null
+            },
+            "false_fill_rate": {
+              "mean": 0.1111111111111111,
+              "sd": null
+            },
+            "drop_rate": {
+              "mean": 0.064,
+              "sd": null
+            },
+            "dropped_correct_share": {
+              "mean": 0.75,
+              "sd": null
+            },
+            "event_type_macro_f1": {
+              "mean": 0.5534798534798535,
+              "sd": null
+            },
+            "event_type_accuracy": {
+              "mean": 0.5714285714285714,
+              "sd": null
+            },
+            "schema_failure_rate": {
+              "mean": 0.42857142857142855,
+              "sd": null
+            },
+            "unparsed_rate": {
+              "mean": 0.0,
+              "sd": null
+            },
+            "mean_quote_words": {
+              "mean": 6.824,
+              "sd": null
+            },
+            "kept_value_not_in_quote_rate": {
+              "mean": 0.06153846153846154,
+              "sd": null
+            },
+            "sec_per_narrative": {
+              "mean": 29.1505,
+              "sd": null
+            },
+            "output_tokens": {
+              "mean": 195.53571428571428,
+              "sd": null
+            }
+          },
+          "per_seed": {
+            "42": {
+              "n": 28,
+              "precision": 0.896,
+              "recall": 0.7671232876712328,
+              "f1": 0.8265682656826568,
+              "emitted": 125,
+              "correct": 112,
+              "gold_has": 146,
+              "hallucination_rate": 0.0,
+              "hallucinated_values": 0,
+              "numeric_date_emitted": 68,
+              "false_fill_rate": 0.1111111111111111,
+              "false_fills": 5,
+              "gold_null_slots": 45,
+              "event_type_accuracy": 0.5714285714285714,
+              "event_type_macro_f1": 0.5534798534798535,
+              "event_type_support": {
+                "Internal Fraud": 4,
+                "External Fraud": 4,
+                "Employment Practices and Workplace Safety": 4,
+                "Clients, Products and Business Practices": 4,
+                "Damage to Physical Assets": 4,
+                "Business Disruption and System Failures": 4,
+                "Execution, Delivery and Process Management": 4
+              },
+              "schema_failure_rate": 0.42857142857142855,
+              "unparsed_rate": 0.0,
+              "per_field": {
+                "event_date": {
+                  "precision": 1.0,
+                  "recall": 0.5416666666666666,
+                  "f1": 0.7027027027027027,
+                  "gold_has": 24,
+                  "gold_null": 4,
+                  "emitted": 13,
+                  "correct": 13,
+                  "false_fill": 0,
+                  "unsupported": 0,
+                  "proposed": 13,
+                  "dropped": 0,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 0,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 0,
+                  "kept": 13,
+                  "quote_words": 237,
+                  "kept_numeric_date": 13,
+                  "value_not_in_quote": 0
+                },
+                "discovery_date": {
+                  "precision": 0.7619047619047619,
+                  "recall": 1.0,
+                  "f1": 0.8648648648648648,
+                  "gold_has": 16,
+                  "gold_null": 12,
+                  "emitted": 21,
+                  "correct": 16,
+                  "false_fill": 5,
+                  "unsupported": 0,
+                  "proposed": 21,
+                  "dropped": 2,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 2,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 1,
+                  "kept": 19,
+                  "quote_words": 143,
+                  "kept_numeric_date": 19,
+                  "value_not_in_quote": 3
+                },
+                "gross_loss_amount": {
+                  "precision": 0.9565217391304348,
+                  "recall": 0.9565217391304348,
+                  "f1": 0.9565217391304348,
+                  "gold_has": 23,
+                  "gold_null": 5,
+                  "emitted": 23,
+                  "correct": 22,
+                  "false_fill": 0,
+                  "unsupported": 0,
+                  "proposed": 23,
+                  "dropped": 1,
+                  "dropped_no_quote": 1,
+                  "dropped_not_verbatim": 0,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 1,
+                  "kept": 22,
+                  "quote_words": 94,
+                  "kept_numeric_date": 22,
+                  "value_not_in_quote": 0
+                },
+                "currency": {
+                  "precision": 1.0,
+                  "recall": 0.9565217391304348,
+                  "f1": 0.9777777777777777,
+                  "gold_has": 23,
+                  "gold_null": 0,
+                  "emitted": 22,
+                  "correct": 22,
+                  "false_fill": 0,
+                  "proposed": 22,
+                  "dropped": 1,
+                  "dropped_no_quote": 1,
+                  "dropped_not_verbatim": 0,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 1,
+                  "kept": 21,
+                  "quote_words": 72,
+                  "kept_numeric_date": 0,
+                  "value_not_in_quote": 0
+                },
+                "recovery_amount": {
+                  "precision": 1.0,
+                  "recall": 1.0,
+                  "f1": 1.0,
+                  "gold_has": 11,
+                  "gold_null": 17,
+                  "emitted": 11,
+                  "correct": 11,
+                  "false_fill": 0,
+                  "unsupported": 0,
+                  "proposed": 11,
+                  "dropped": 0,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 0,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 0,
+                  "kept": 11,
+                  "quote_words": 48,
+                  "kept_numeric_date": 11,
+                  "value_not_in_quote": 1
+                },
+                "business_line": {
+                  "precision": 0.4,
+                  "recall": 0.16666666666666666,
+                  "f1": 0.23529411764705882,
+                  "gold_has": 24,
+                  "gold_null": 4,
+                  "emitted": 10,
+                  "correct": 4,
+                  "false_fill": 0,
+                  "proposed": 10,
+                  "dropped": 3,
+                  "dropped_no_quote": 3,
+                  "dropped_not_verbatim": 0,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 2,
+                  "kept": 7,
+                  "quote_words": 46,
+                  "kept_numeric_date": 0,
+                  "value_not_in_quote": 0
+                },
+                "cause": {
+                  "precision": 0.96,
+                  "recall": 0.96,
+                  "f1": 0.96,
+                  "gold_has": 25,
+                  "gold_null": 3,
+                  "emitted": 25,
+                  "correct": 24,
+                  "false_fill": 0,
+                  "proposed": 25,
+                  "dropped": 1,
+                  "dropped_no_quote": 1,
+                  "dropped_not_verbatim": 0,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 1,
+                  "kept": 24,
+                  "quote_words": 213,
+                  "kept_numeric_date": 0,
+                  "value_not_in_quote": 0
+                }
+              },
+              "proposed": 125,
+              "dropped": 8,
+              "drop_rate": 0.064,
+              "dropped_no_quote": 6,
+              "dropped_not_verbatim": 2,
+              "dropped_lenient_ok": 0,
+              "dropped_correct": 6,
+              "dropped_correct_share": 0.75,
+              "mean_quote_words": 6.824,
+              "kept_value_not_in_quote": 4,
+              "kept_value_not_in_quote_rate": 0.06153846153846154,
+              "sec_per_narrative": 29.1505,
+              "sec_mean": 29.652214285714287,
+              "output_tokens": 195.53571428571428,
+              "errors": 0,
+              "truncated": 0
+            }
+          }
+        },
+        "fmt-free_anc-on_t-0.7|on": {
+          "format": "free",
+          "anchor_arm": "on",
+          "temperature": 0.7,
+          "seeds": [
+            42
+          ],
+          "n_total": 28,
+          "mean": {
+            "precision": {
+              "mean": 0.9166666666666666,
+              "sd": null
+            },
+            "recall": {
+              "mean": 0.6027397260273972,
+              "sd": null
+            },
+            "f1": {
+              "mean": 0.7272727272727272,
+              "sd": null
+            },
+            "hallucination_rate": {
+              "mean": 0.0,
+              "sd": null
+            },
+            "false_fill_rate": {
+              "mean": 0.044444444444444446,
+              "sd": null
+            },
+            "drop_rate": {
+              "mean": 0.14285714285714285,
+              "sd": null
+            },
+            "dropped_correct_share": {
+              "mean": 0.75,
+              "sd": null
+            },
+            "event_type_macro_f1": {
+              "mean": 0.5194662480376766,
+              "sd": null
+            },
+            "event_type_accuracy": {
+              "mean": 0.5,
+              "sd": null
+            },
+            "schema_failure_rate": {
+              "mean": 0.5,
+              "sd": null
+            },
+            "unparsed_rate": {
+              "mean": 0.07142857142857142,
+              "sd": null
+            },
+            "mean_quote_words": {
+              "mean": 6.723214285714286,
+              "sd": null
+            },
+            "kept_value_not_in_quote_rate": {
+              "mean": 0.08,
+              "sd": null
+            },
+            "sec_per_narrative": {
+              "mean": 26.4105,
+              "sd": null
+            },
+            "output_tokens": {
+              "mean": 198.10714285714286,
+              "sd": null
+            }
+          },
+          "per_seed": {
+            "42": {
+              "n": 28,
+              "precision": 0.9166666666666666,
+              "recall": 0.6027397260273972,
+              "f1": 0.7272727272727272,
+              "emitted": 96,
+              "correct": 88,
+              "gold_has": 146,
+              "hallucination_rate": 0.0,
+              "hallucinated_values": 0,
+              "numeric_date_emitted": 50,
+              "false_fill_rate": 0.044444444444444446,
+              "false_fills": 2,
+              "gold_null_slots": 45,
+              "event_type_accuracy": 0.5,
+              "event_type_macro_f1": 0.5194662480376766,
+              "event_type_support": {
+                "Internal Fraud": 4,
+                "External Fraud": 4,
+                "Employment Practices and Workplace Safety": 4,
+                "Clients, Products and Business Practices": 4,
+                "Damage to Physical Assets": 4,
+                "Business Disruption and System Failures": 4,
+                "Execution, Delivery and Process Management": 4
+              },
+              "schema_failure_rate": 0.5,
+              "unparsed_rate": 0.07142857142857142,
+              "per_field": {
+                "event_date": {
+                  "precision": 1.0,
+                  "recall": 0.4583333333333333,
+                  "f1": 0.6285714285714286,
+                  "gold_has": 24,
+                  "gold_null": 4,
+                  "emitted": 11,
+                  "correct": 11,
+                  "false_fill": 0,
+                  "unsupported": 0,
+                  "proposed": 11,
+                  "dropped": 0,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 0,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 0,
+                  "kept": 11,
+                  "quote_words": 225,
+                  "kept_numeric_date": 11,
+                  "value_not_in_quote": 0
+                },
+                "discovery_date": {
+                  "precision": 0.8666666666666667,
+                  "recall": 0.8125,
+                  "f1": 0.8387096774193549,
+                  "gold_has": 16,
+                  "gold_null": 12,
+                  "emitted": 15,
+                  "correct": 13,
+                  "false_fill": 2,
+                  "unsupported": 0,
+                  "proposed": 17,
+                  "dropped": 2,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 2,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 1,
+                  "kept": 15,
+                  "quote_words": 120,
+                  "kept_numeric_date": 15,
+                  "value_not_in_quote": 4
+                },
+                "gross_loss_amount": {
+                  "precision": 1.0,
+                  "recall": 0.7391304347826086,
+                  "f1": 0.85,
+                  "gold_has": 23,
+                  "gold_null": 5,
+                  "emitted": 17,
+                  "correct": 17,
+                  "false_fill": 0,
+                  "unsupported": 0,
+                  "proposed": 20,
+                  "dropped": 3,
+                  "dropped_no_quote": 2,
+                  "dropped_not_verbatim": 1,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 3,
+                  "kept": 17,
+                  "quote_words": 73,
+                  "kept_numeric_date": 17,
+                  "value_not_in_quote": 0
+                },
+                "currency": {
+                  "precision": 1.0,
+                  "recall": 0.7391304347826086,
+                  "f1": 0.85,
+                  "gold_has": 23,
+                  "gold_null": 0,
+                  "emitted": 17,
+                  "correct": 17,
+                  "false_fill": 0,
+                  "proposed": 19,
+                  "dropped": 2,
+                  "dropped_no_quote": 2,
+                  "dropped_not_verbatim": 0,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 2,
+                  "kept": 17,
+                  "quote_words": 52,
+                  "kept_numeric_date": 0,
+                  "value_not_in_quote": 0
+                },
+                "recovery_amount": {
+                  "precision": 1.0,
+                  "recall": 0.6363636363636364,
+                  "f1": 0.7777777777777778,
+                  "gold_has": 11,
+                  "gold_null": 17,
+                  "emitted": 7,
+                  "correct": 7,
+                  "false_fill": 0,
+                  "unsupported": 0,
+                  "proposed": 9,
+                  "dropped": 2,
+                  "dropped_no_quote": 1,
+                  "dropped_not_verbatim": 1,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 2,
+                  "kept": 7,
+                  "quote_words": 34,
+                  "kept_numeric_date": 7,
+                  "value_not_in_quote": 0
+                },
+                "business_line": {
+                  "precision": 0.14285714285714285,
+                  "recall": 0.041666666666666664,
+                  "f1": 0.06451612903225806,
+                  "gold_has": 24,
+                  "gold_null": 4,
+                  "emitted": 7,
+                  "correct": 1,
+                  "false_fill": 0,
+                  "proposed": 13,
+                  "dropped": 6,
+                  "dropped_no_quote": 4,
+                  "dropped_not_verbatim": 2,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 3,
+                  "kept": 7,
+                  "quote_words": 47,
+                  "kept_numeric_date": 0,
+                  "value_not_in_quote": 0
+                },
+                "cause": {
+                  "precision": 1.0,
+                  "recall": 0.88,
+                  "f1": 0.9361702127659575,
+                  "gold_has": 25,
+                  "gold_null": 3,
+                  "emitted": 22,
+                  "correct": 22,
+                  "false_fill": 0,
+                  "proposed": 23,
+                  "dropped": 1,
+                  "dropped_no_quote": 1,
+                  "dropped_not_verbatim": 0,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 1,
+                  "kept": 22,
+                  "quote_words": 202,
+                  "kept_numeric_date": 0,
+                  "value_not_in_quote": 0
+                }
+              },
+              "proposed": 112,
+              "dropped": 16,
+              "drop_rate": 0.14285714285714285,
+              "dropped_no_quote": 10,
+              "dropped_not_verbatim": 6,
+              "dropped_lenient_ok": 0,
+              "dropped_correct": 12,
+              "dropped_correct_share": 0.75,
+              "mean_quote_words": 6.723214285714286,
+              "kept_value_not_in_quote": 4,
+              "kept_value_not_in_quote_rate": 0.08,
+              "sec_per_narrative": 26.4105,
+              "sec_mean": 45.91142857142857,
+              "output_tokens": 198.10714285714286,
+              "errors": 0,
+              "truncated": 0
+            }
+          }
+        },
+        "fmt-free_anc-on_t-0.7|quotes_only": {
+          "format": "free",
+          "anchor_arm": "quotes_only",
+          "temperature": 0.7,
+          "seeds": [
+            42
+          ],
+          "n_total": 28,
+          "mean": {
+            "precision": {
+              "mean": 0.8928571428571429,
+              "sd": null
+            },
+            "recall": {
+              "mean": 0.684931506849315,
+              "sd": null
+            },
+            "f1": {
+              "mean": 0.7751937984496124,
+              "sd": null
+            },
+            "hallucination_rate": {
+              "mean": 0.0,
+              "sd": null
+            },
+            "false_fill_rate": {
+              "mean": 0.08888888888888889,
+              "sd": null
+            },
+            "drop_rate": {
+              "mean": 0.14285714285714285,
+              "sd": null
+            },
+            "dropped_correct_share": {
+              "mean": 0.75,
+              "sd": null
+            },
+            "event_type_macro_f1": {
+              "mean": 0.5194662480376766,
+              "sd": null
+            },
+            "event_type_accuracy": {
+              "mean": 0.5,
+              "sd": null
+            },
+            "schema_failure_rate": {
+              "mean": 0.5,
+              "sd": null
+            },
+            "unparsed_rate": {
+              "mean": 0.07142857142857142,
+              "sd": null
+            },
+            "mean_quote_words": {
+              "mean": 6.723214285714286,
+              "sd": null
+            },
+            "kept_value_not_in_quote_rate": {
+              "mean": 0.08,
+              "sd": null
+            },
+            "sec_per_narrative": {
+              "mean": 26.4105,
+              "sd": null
+            },
+            "output_tokens": {
+              "mean": 198.10714285714286,
+              "sd": null
+            }
+          },
+          "per_seed": {
+            "42": {
+              "n": 28,
+              "precision": 0.8928571428571429,
+              "recall": 0.684931506849315,
+              "f1": 0.7751937984496124,
+              "emitted": 112,
+              "correct": 100,
+              "gold_has": 146,
+              "hallucination_rate": 0.0,
+              "hallucinated_values": 0,
+              "numeric_date_emitted": 57,
+              "false_fill_rate": 0.08888888888888889,
+              "false_fills": 4,
+              "gold_null_slots": 45,
+              "event_type_accuracy": 0.5,
+              "event_type_macro_f1": 0.5194662480376766,
+              "event_type_support": {
+                "Internal Fraud": 4,
+                "External Fraud": 4,
+                "Employment Practices and Workplace Safety": 4,
+                "Clients, Products and Business Practices": 4,
+                "Damage to Physical Assets": 4,
+                "Business Disruption and System Failures": 4,
+                "Execution, Delivery and Process Management": 4
+              },
+              "schema_failure_rate": 0.5,
+              "unparsed_rate": 0.07142857142857142,
+              "per_field": {
+                "event_date": {
+                  "precision": 1.0,
+                  "recall": 0.4583333333333333,
+                  "f1": 0.6285714285714286,
+                  "gold_has": 24,
+                  "gold_null": 4,
+                  "emitted": 11,
+                  "correct": 11,
+                  "false_fill": 0,
+                  "unsupported": 0,
+                  "proposed": 11,
+                  "dropped": 0,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 0,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 0,
+                  "kept": 11,
+                  "quote_words": 225,
+                  "kept_numeric_date": 11,
+                  "value_not_in_quote": 0
+                },
+                "discovery_date": {
+                  "precision": 0.8235294117647058,
+                  "recall": 0.875,
+                  "f1": 0.8484848484848485,
+                  "gold_has": 16,
+                  "gold_null": 12,
+                  "emitted": 17,
+                  "correct": 14,
+                  "false_fill": 3,
+                  "unsupported": 0,
+                  "proposed": 17,
+                  "dropped": 2,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 2,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 1,
+                  "kept": 15,
+                  "quote_words": 120,
+                  "kept_numeric_date": 15,
+                  "value_not_in_quote": 4
+                },
+                "gross_loss_amount": {
+                  "precision": 1.0,
+                  "recall": 0.8695652173913043,
+                  "f1": 0.9302325581395349,
+                  "gold_has": 23,
+                  "gold_null": 5,
+                  "emitted": 20,
+                  "correct": 20,
+                  "false_fill": 0,
+                  "unsupported": 0,
+                  "proposed": 20,
+                  "dropped": 3,
+                  "dropped_no_quote": 2,
+                  "dropped_not_verbatim": 1,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 3,
+                  "kept": 17,
+                  "quote_words": 73,
+                  "kept_numeric_date": 17,
+                  "value_not_in_quote": 0
+                },
+                "currency": {
+                  "precision": 1.0,
+                  "recall": 0.8260869565217391,
+                  "f1": 0.9047619047619047,
+                  "gold_has": 23,
+                  "gold_null": 0,
+                  "emitted": 19,
+                  "correct": 19,
+                  "false_fill": 0,
+                  "proposed": 19,
+                  "dropped": 2,
+                  "dropped_no_quote": 2,
+                  "dropped_not_verbatim": 0,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 2,
+                  "kept": 17,
+                  "quote_words": 52,
+                  "kept_numeric_date": 0,
+                  "value_not_in_quote": 0
+                },
+                "recovery_amount": {
+                  "precision": 1.0,
+                  "recall": 0.8181818181818182,
+                  "f1": 0.9,
+                  "gold_has": 11,
+                  "gold_null": 17,
+                  "emitted": 9,
+                  "correct": 9,
+                  "false_fill": 0,
+                  "unsupported": 0,
+                  "proposed": 9,
+                  "dropped": 2,
+                  "dropped_no_quote": 1,
+                  "dropped_not_verbatim": 1,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 2,
+                  "kept": 7,
+                  "quote_words": 34,
+                  "kept_numeric_date": 7,
+                  "value_not_in_quote": 0
+                },
+                "business_line": {
+                  "precision": 0.3076923076923077,
+                  "recall": 0.16666666666666666,
+                  "f1": 0.21621621621621623,
+                  "gold_has": 24,
+                  "gold_null": 4,
+                  "emitted": 13,
+                  "correct": 4,
+                  "false_fill": 1,
+                  "proposed": 13,
+                  "dropped": 6,
+                  "dropped_no_quote": 4,
+                  "dropped_not_verbatim": 2,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 3,
+                  "kept": 7,
+                  "quote_words": 47,
+                  "kept_numeric_date": 0,
+                  "value_not_in_quote": 0
+                },
+                "cause": {
+                  "precision": 1.0,
+                  "recall": 0.92,
+                  "f1": 0.9583333333333334,
+                  "gold_has": 25,
+                  "gold_null": 3,
+                  "emitted": 23,
+                  "correct": 23,
+                  "false_fill": 0,
+                  "proposed": 23,
+                  "dropped": 1,
+                  "dropped_no_quote": 1,
+                  "dropped_not_verbatim": 0,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 1,
+                  "kept": 22,
+                  "quote_words": 202,
+                  "kept_numeric_date": 0,
+                  "value_not_in_quote": 0
+                }
+              },
+              "proposed": 112,
+              "dropped": 16,
+              "drop_rate": 0.14285714285714285,
+              "dropped_no_quote": 10,
+              "dropped_not_verbatim": 6,
+              "dropped_lenient_ok": 0,
+              "dropped_correct": 12,
+              "dropped_correct_share": 0.75,
+              "mean_quote_words": 6.723214285714286,
+              "kept_value_not_in_quote": 4,
+              "kept_value_not_in_quote_rate": 0.08,
+              "sec_per_narrative": 26.4105,
+              "sec_mean": 45.91142857142857,
+              "output_tokens": 198.10714285714286,
+              "errors": 0,
+              "truncated": 0
+            }
+          }
+        },
+        "fmt-schema_anc-off_t-0|off": {
+          "format": "schema",
+          "anchor_arm": "off",
+          "temperature": 0.0,
+          "seeds": [
+            42
+          ],
+          "n_total": 28,
+          "mean": {
+            "precision": {
+              "mean": 0.868421052631579,
+              "sd": null
+            },
+            "recall": {
+              "mean": 0.9041095890410958,
+              "sd": null
+            },
+            "f1": {
+              "mean": 0.8859060402684564,
+              "sd": null
+            },
+            "hallucination_rate": {
+              "mean": 0.0,
+              "sd": null
+            },
+            "false_fill_rate": {
+              "mean": 0.13333333333333333,
+              "sd": null
+            },
+            "drop_rate": {
+              "mean": null,
+              "sd": null
+            },
+            "dropped_correct_share": {
+              "mean": null,
+              "sd": null
+            },
+            "event_type_macro_f1": {
+              "mean": 0.6785714285714286,
+              "sd": null
+            },
+            "event_type_accuracy": {
+              "mean": 0.6785714285714286,
+              "sd": null
+            },
+            "schema_failure_rate": {
+              "mean": 0.0,
+              "sd": null
+            },
+            "unparsed_rate": {
+              "mean": 0.0,
+              "sd": null
+            },
+            "mean_quote_words": {
+              "mean": null,
+              "sd": null
+            },
+            "kept_value_not_in_quote_rate": {
+              "mean": null,
+              "sd": null
+            },
+            "sec_per_narrative": {
+              "mean": 17.1235,
+              "sd": null
+            },
+            "output_tokens": {
+              "mean": 95.75,
+              "sd": null
+            }
+          },
+          "per_seed": {
+            "42": {
+              "n": 28,
+              "precision": 0.868421052631579,
+              "recall": 0.9041095890410958,
+              "f1": 0.8859060402684564,
+              "emitted": 152,
+              "correct": 132,
+              "gold_has": 146,
+              "hallucination_rate": 0.0,
+              "hallucinated_values": 0,
+              "numeric_date_emitted": 77,
+              "false_fill_rate": 0.13333333333333333,
+              "false_fills": 6,
+              "gold_null_slots": 45,
+              "event_type_accuracy": 0.6785714285714286,
+              "event_type_macro_f1": 0.6785714285714286,
+              "event_type_support": {
+                "Internal Fraud": 4,
+                "External Fraud": 4,
+                "Employment Practices and Workplace Safety": 4,
+                "Clients, Products and Business Practices": 4,
+                "Damage to Physical Assets": 4,
+                "Business Disruption and System Failures": 4,
+                "Execution, Delivery and Process Management": 4
+              },
+              "schema_failure_rate": 0.0,
+              "unparsed_rate": 0.0,
+              "per_field": {
+                "event_date": {
+                  "precision": 0.96,
+                  "recall": 1.0,
+                  "f1": 0.9795918367346939,
+                  "gold_has": 24,
+                  "gold_null": 4,
+                  "emitted": 25,
+                  "correct": 24,
+                  "false_fill": 1,
+                  "unsupported": 0
+                },
+                "discovery_date": {
+                  "precision": 0.8888888888888888,
+                  "recall": 1.0,
+                  "f1": 0.9411764705882353,
+                  "gold_has": 16,
+                  "gold_null": 12,
+                  "emitted": 18,
+                  "correct": 16,
+                  "false_fill": 2,
+                  "unsupported": 0
+                },
+                "gross_loss_amount": {
+                  "precision": 0.9565217391304348,
+                  "recall": 0.9565217391304348,
+                  "f1": 0.9565217391304348,
+                  "gold_has": 23,
+                  "gold_null": 5,
+                  "emitted": 23,
+                  "correct": 22,
+                  "false_fill": 0,
+                  "unsupported": 0
+                },
+                "currency": {
+                  "precision": 1.0,
+                  "recall": 1.0,
+                  "f1": 1.0,
+                  "gold_has": 23,
+                  "gold_null": 0,
+                  "emitted": 23,
+                  "correct": 23,
+                  "false_fill": 0
+                },
+                "recovery_amount": {
+                  "precision": 1.0,
+                  "recall": 1.0,
+                  "f1": 1.0,
+                  "gold_has": 11,
+                  "gold_null": 17,
+                  "emitted": 11,
+                  "correct": 11,
+                  "false_fill": 0,
+                  "unsupported": 0
+                },
+                "business_line": {
+                  "precision": 0.46153846153846156,
+                  "recall": 0.5,
+                  "f1": 0.48000000000000004,
+                  "gold_has": 24,
+                  "gold_null": 4,
+                  "emitted": 26,
+                  "correct": 12,
+                  "false_fill": 2
+                },
+                "cause": {
+                  "precision": 0.9230769230769231,
+                  "recall": 0.96,
+                  "f1": 0.9411764705882353,
+                  "gold_has": 25,
+                  "gold_null": 3,
+                  "emitted": 26,
+                  "correct": 24,
+                  "false_fill": 1
+                }
+              },
+              "sec_per_narrative": 17.1235,
+              "sec_mean": 17.162928571428573,
+              "output_tokens": 95.75,
+              "errors": 0,
+              "truncated": 0
+            }
+          }
+        },
+        "fmt-schema_anc-off_t-0.7|off": {
+          "format": "schema",
+          "anchor_arm": "off",
+          "temperature": 0.7,
+          "seeds": [
+            42
+          ],
+          "n_total": 28,
+          "mean": {
+            "precision": {
+              "mean": 0.8552631578947368,
+              "sd": null
+            },
+            "recall": {
+              "mean": 0.8904109589041096,
+              "sd": null
+            },
+            "f1": {
+              "mean": 0.8724832214765101,
+              "sd": null
+            },
+            "hallucination_rate": {
+              "mean": 0.0,
+              "sd": null
+            },
+            "false_fill_rate": {
+              "mean": 0.13333333333333333,
+              "sd": null
+            },
+            "drop_rate": {
+              "mean": null,
+              "sd": null
+            },
+            "dropped_correct_share": {
+              "mean": null,
+              "sd": null
+            },
+            "event_type_macro_f1": {
+              "mean": 0.6609977324263038,
+              "sd": null
+            },
+            "event_type_accuracy": {
+              "mean": 0.6785714285714286,
+              "sd": null
+            },
+            "schema_failure_rate": {
+              "mean": 0.0,
+              "sd": null
+            },
+            "unparsed_rate": {
+              "mean": 0.0,
+              "sd": null
+            },
+            "mean_quote_words": {
+              "mean": null,
+              "sd": null
+            },
+            "kept_value_not_in_quote_rate": {
+              "mean": null,
+              "sd": null
+            },
+            "sec_per_narrative": {
+              "mean": 15.850999999999999,
+              "sd": null
+            },
+            "output_tokens": {
+              "mean": 95.85714285714286,
+              "sd": null
+            }
+          },
+          "per_seed": {
+            "42": {
+              "n": 28,
+              "precision": 0.8552631578947368,
+              "recall": 0.8904109589041096,
+              "f1": 0.8724832214765101,
+              "emitted": 152,
+              "correct": 130,
+              "gold_has": 146,
+              "hallucination_rate": 0.0,
+              "hallucinated_values": 0,
+              "numeric_date_emitted": 77,
+              "false_fill_rate": 0.13333333333333333,
+              "false_fills": 6,
+              "gold_null_slots": 45,
+              "event_type_accuracy": 0.6785714285714286,
+              "event_type_macro_f1": 0.6609977324263038,
+              "event_type_support": {
+                "Internal Fraud": 4,
+                "External Fraud": 4,
+                "Employment Practices and Workplace Safety": 4,
+                "Clients, Products and Business Practices": 4,
+                "Damage to Physical Assets": 4,
+                "Business Disruption and System Failures": 4,
+                "Execution, Delivery and Process Management": 4
+              },
+              "schema_failure_rate": 0.0,
+              "unparsed_rate": 0.0,
+              "per_field": {
+                "event_date": {
+                  "precision": 0.96,
+                  "recall": 1.0,
+                  "f1": 0.9795918367346939,
+                  "gold_has": 24,
+                  "gold_null": 4,
+                  "emitted": 25,
+                  "correct": 24,
+                  "false_fill": 1,
+                  "unsupported": 0
+                },
+                "discovery_date": {
+                  "precision": 0.8888888888888888,
+                  "recall": 1.0,
+                  "f1": 0.9411764705882353,
+                  "gold_has": 16,
+                  "gold_null": 12,
+                  "emitted": 18,
+                  "correct": 16,
+                  "false_fill": 2,
+                  "unsupported": 0
+                },
+                "gross_loss_amount": {
+                  "precision": 0.9565217391304348,
+                  "recall": 0.9565217391304348,
+                  "f1": 0.9565217391304348,
+                  "gold_has": 23,
+                  "gold_null": 5,
+                  "emitted": 23,
+                  "correct": 22,
+                  "false_fill": 0,
+                  "unsupported": 0
+                },
+                "currency": {
+                  "precision": 1.0,
+                  "recall": 1.0,
+                  "f1": 1.0,
+                  "gold_has": 23,
+                  "gold_null": 0,
+                  "emitted": 23,
+                  "correct": 23,
+                  "false_fill": 0
+                },
+                "recovery_amount": {
+                  "precision": 1.0,
+                  "recall": 1.0,
+                  "f1": 1.0,
+                  "gold_has": 11,
+                  "gold_null": 17,
+                  "emitted": 11,
+                  "correct": 11,
+                  "false_fill": 0,
+                  "unsupported": 0
+                },
+                "business_line": {
+                  "precision": 0.4230769230769231,
+                  "recall": 0.4583333333333333,
+                  "f1": 0.43999999999999995,
+                  "gold_has": 24,
+                  "gold_null": 4,
+                  "emitted": 26,
+                  "correct": 11,
+                  "false_fill": 2
+                },
+                "cause": {
+                  "precision": 0.8846153846153846,
+                  "recall": 0.92,
+                  "f1": 0.9019607843137256,
+                  "gold_has": 25,
+                  "gold_null": 3,
+                  "emitted": 26,
+                  "correct": 23,
+                  "false_fill": 1
+                }
+              },
+              "sec_per_narrative": 15.850999999999999,
+              "sec_mean": 474.6533214285714,
+              "output_tokens": 95.85714285714286,
+              "errors": 0,
+              "truncated": 0
+            }
+          }
+        },
+        "fmt-schema_anc-on_t-0|on": {
+          "format": "schema",
+          "anchor_arm": "on",
+          "temperature": 0.0,
+          "seeds": [
+            42
+          ],
+          "n_total": 28,
+          "mean": {
+            "precision": {
+              "mean": 0.9180327868852459,
+              "sd": null
+            },
+            "recall": {
+              "mean": 0.7671232876712328,
+              "sd": null
+            },
+            "f1": {
+              "mean": 0.8358208955223879,
+              "sd": null
+            },
+            "hallucination_rate": {
+              "mean": 0.0,
+              "sd": null
+            },
+            "false_fill_rate": {
+              "mean": 0.08888888888888889,
+              "sd": null
+            },
+            "drop_rate": {
+              "mean": 0.024,
+              "sd": null
+            },
+            "dropped_correct_share": {
+              "mean": 0.6666666666666666,
+              "sd": null
+            },
+            "event_type_macro_f1": {
+              "mean": 0.5578231292517006,
+              "sd": null
+            },
+            "event_type_accuracy": {
+              "mean": 0.5714285714285714,
+              "sd": null
+            },
+            "schema_failure_rate": {
+              "mean": 0.0,
+              "sd": null
+            },
+            "unparsed_rate": {
+              "mean": 0.0,
+              "sd": null
+            },
+            "mean_quote_words": {
+              "mean": 7.176,
+              "sd": null
+            },
+            "kept_value_not_in_quote_rate": {
+              "mean": 0.06060606060606061,
+              "sd": null
+            },
+            "sec_per_narrative": {
+              "mean": 27.2815,
+              "sd": null
+            },
+            "output_tokens": {
+              "mean": 202.75,
+              "sd": null
+            }
+          },
+          "per_seed": {
+            "42": {
+              "n": 28,
+              "precision": 0.9180327868852459,
+              "recall": 0.7671232876712328,
+              "f1": 0.8358208955223879,
+              "emitted": 122,
+              "correct": 112,
+              "gold_has": 146,
+              "hallucination_rate": 0.0,
+              "hallucinated_values": 0,
+              "numeric_date_emitted": 66,
+              "false_fill_rate": 0.08888888888888889,
+              "false_fills": 4,
+              "gold_null_slots": 45,
+              "event_type_accuracy": 0.5714285714285714,
+              "event_type_macro_f1": 0.5578231292517006,
+              "event_type_support": {
+                "Internal Fraud": 4,
+                "External Fraud": 4,
+                "Employment Practices and Workplace Safety": 4,
+                "Clients, Products and Business Practices": 4,
+                "Damage to Physical Assets": 4,
+                "Business Disruption and System Failures": 4,
+                "Execution, Delivery and Process Management": 4
+              },
+              "schema_failure_rate": 0.0,
+              "unparsed_rate": 0.0,
+              "per_field": {
+                "event_date": {
+                  "precision": 1.0,
+                  "recall": 0.5416666666666666,
+                  "f1": 0.7027027027027027,
+                  "gold_has": 24,
+                  "gold_null": 4,
+                  "emitted": 13,
+                  "correct": 13,
+                  "false_fill": 0,
+                  "unsupported": 0,
+                  "proposed": 13,
+                  "dropped": 0,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 0,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 0,
+                  "kept": 13,
+                  "quote_words": 237,
+                  "kept_numeric_date": 13,
+                  "value_not_in_quote": 0
+                },
+                "discovery_date": {
+                  "precision": 0.7894736842105263,
+                  "recall": 0.9375,
+                  "f1": 0.8571428571428572,
+                  "gold_has": 16,
+                  "gold_null": 12,
+                  "emitted": 19,
+                  "correct": 15,
+                  "false_fill": 4,
+                  "unsupported": 0,
+                  "proposed": 21,
+                  "dropped": 2,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 2,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 1,
+                  "kept": 19,
+                  "quote_words": 143,
+                  "kept_numeric_date": 19,
+                  "value_not_in_quote": 3
+                },
+                "gross_loss_amount": {
+                  "precision": 0.9565217391304348,
+                  "recall": 0.9565217391304348,
+                  "f1": 0.9565217391304348,
+                  "gold_has": 23,
+                  "gold_null": 5,
+                  "emitted": 23,
+                  "correct": 22,
+                  "false_fill": 0,
+                  "unsupported": 0,
+                  "proposed": 23,
+                  "dropped": 0,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 0,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 0,
+                  "kept": 23,
+                  "quote_words": 99,
+                  "kept_numeric_date": 23,
+                  "value_not_in_quote": 0
+                },
+                "currency": {
+                  "precision": 1.0,
+                  "recall": 0.9565217391304348,
+                  "f1": 0.9777777777777777,
+                  "gold_has": 23,
+                  "gold_null": 0,
+                  "emitted": 22,
+                  "correct": 22,
+                  "false_fill": 0,
+                  "proposed": 22,
+                  "dropped": 0,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 0,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 0,
+                  "kept": 22,
+                  "quote_words": 77,
+                  "kept_numeric_date": 0,
+                  "value_not_in_quote": 0
+                },
+                "recovery_amount": {
+                  "precision": 1.0,
+                  "recall": 1.0,
+                  "f1": 1.0,
+                  "gold_has": 11,
+                  "gold_null": 17,
+                  "emitted": 11,
+                  "correct": 11,
+                  "false_fill": 0,
+                  "unsupported": 0,
+                  "proposed": 11,
+                  "dropped": 0,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 0,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 0,
+                  "kept": 11,
+                  "quote_words": 48,
+                  "kept_numeric_date": 11,
+                  "value_not_in_quote": 1
+                },
+                "business_line": {
+                  "precision": 0.5555555555555556,
+                  "recall": 0.20833333333333334,
+                  "f1": 0.30303030303030304,
+                  "gold_has": 24,
+                  "gold_null": 4,
+                  "emitted": 9,
+                  "correct": 5,
+                  "false_fill": 0,
+                  "proposed": 10,
+                  "dropped": 1,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 1,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 1,
+                  "kept": 9,
+                  "quote_words": 74,
+                  "kept_numeric_date": 0,
+                  "value_not_in_quote": 0
+                },
+                "cause": {
+                  "precision": 0.96,
+                  "recall": 0.96,
+                  "f1": 0.96,
+                  "gold_has": 25,
+                  "gold_null": 3,
+                  "emitted": 25,
+                  "correct": 24,
+                  "false_fill": 0,
+                  "proposed": 25,
+                  "dropped": 0,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 0,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 0,
+                  "kept": 25,
+                  "quote_words": 219,
+                  "kept_numeric_date": 0,
+                  "value_not_in_quote": 0
+                }
+              },
+              "proposed": 125,
+              "dropped": 3,
+              "drop_rate": 0.024,
+              "dropped_no_quote": 0,
+              "dropped_not_verbatim": 3,
+              "dropped_lenient_ok": 0,
+              "dropped_correct": 2,
+              "dropped_correct_share": 0.6666666666666666,
+              "mean_quote_words": 7.176,
+              "kept_value_not_in_quote": 4,
+              "kept_value_not_in_quote_rate": 0.06060606060606061,
+              "sec_per_narrative": 27.2815,
+              "sec_mean": 440.26203571428573,
+              "output_tokens": 202.75,
+              "errors": 0,
+              "truncated": 0
+            }
+          }
+        },
+        "fmt-schema_anc-on_t-0|quotes_only": {
+          "format": "schema",
+          "anchor_arm": "quotes_only",
+          "temperature": 0.0,
+          "seeds": [
+            42
+          ],
+          "n_total": 28,
+          "mean": {
+            "precision": {
+              "mean": 0.912,
+              "sd": null
+            },
+            "recall": {
+              "mean": 0.7808219178082192,
+              "sd": null
+            },
+            "f1": {
+              "mean": 0.8413284132841329,
+              "sd": null
+            },
+            "hallucination_rate": {
+              "mean": 0.0,
+              "sd": null
+            },
+            "false_fill_rate": {
+              "mean": 0.1111111111111111,
+              "sd": null
+            },
+            "drop_rate": {
+              "mean": 0.024,
+              "sd": null
+            },
+            "dropped_correct_share": {
+              "mean": 0.6666666666666666,
+              "sd": null
+            },
+            "event_type_macro_f1": {
+              "mean": 0.5578231292517006,
+              "sd": null
+            },
+            "event_type_accuracy": {
+              "mean": 0.5714285714285714,
+              "sd": null
+            },
+            "schema_failure_rate": {
+              "mean": 0.0,
+              "sd": null
+            },
+            "unparsed_rate": {
+              "mean": 0.0,
+              "sd": null
+            },
+            "mean_quote_words": {
+              "mean": 7.176,
+              "sd": null
+            },
+            "kept_value_not_in_quote_rate": {
+              "mean": 0.06060606060606061,
+              "sd": null
+            },
+            "sec_per_narrative": {
+              "mean": 27.2815,
+              "sd": null
+            },
+            "output_tokens": {
+              "mean": 202.75,
+              "sd": null
+            }
+          },
+          "per_seed": {
+            "42": {
+              "n": 28,
+              "precision": 0.912,
+              "recall": 0.7808219178082192,
+              "f1": 0.8413284132841329,
+              "emitted": 125,
+              "correct": 114,
+              "gold_has": 146,
+              "hallucination_rate": 0.0,
+              "hallucinated_values": 0,
+              "numeric_date_emitted": 68,
+              "false_fill_rate": 0.1111111111111111,
+              "false_fills": 5,
+              "gold_null_slots": 45,
+              "event_type_accuracy": 0.5714285714285714,
+              "event_type_macro_f1": 0.5578231292517006,
+              "event_type_support": {
+                "Internal Fraud": 4,
+                "External Fraud": 4,
+                "Employment Practices and Workplace Safety": 4,
+                "Clients, Products and Business Practices": 4,
+                "Damage to Physical Assets": 4,
+                "Business Disruption and System Failures": 4,
+                "Execution, Delivery and Process Management": 4
+              },
+              "schema_failure_rate": 0.0,
+              "unparsed_rate": 0.0,
+              "per_field": {
+                "event_date": {
+                  "precision": 1.0,
+                  "recall": 0.5416666666666666,
+                  "f1": 0.7027027027027027,
+                  "gold_has": 24,
+                  "gold_null": 4,
+                  "emitted": 13,
+                  "correct": 13,
+                  "false_fill": 0,
+                  "unsupported": 0,
+                  "proposed": 13,
+                  "dropped": 0,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 0,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 0,
+                  "kept": 13,
+                  "quote_words": 237,
+                  "kept_numeric_date": 13,
+                  "value_not_in_quote": 0
+                },
+                "discovery_date": {
+                  "precision": 0.7619047619047619,
+                  "recall": 1.0,
+                  "f1": 0.8648648648648648,
+                  "gold_has": 16,
+                  "gold_null": 12,
+                  "emitted": 21,
+                  "correct": 16,
+                  "false_fill": 5,
+                  "unsupported": 0,
+                  "proposed": 21,
+                  "dropped": 2,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 2,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 1,
+                  "kept": 19,
+                  "quote_words": 143,
+                  "kept_numeric_date": 19,
+                  "value_not_in_quote": 3
+                },
+                "gross_loss_amount": {
+                  "precision": 0.9565217391304348,
+                  "recall": 0.9565217391304348,
+                  "f1": 0.9565217391304348,
+                  "gold_has": 23,
+                  "gold_null": 5,
+                  "emitted": 23,
+                  "correct": 22,
+                  "false_fill": 0,
+                  "unsupported": 0,
+                  "proposed": 23,
+                  "dropped": 0,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 0,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 0,
+                  "kept": 23,
+                  "quote_words": 99,
+                  "kept_numeric_date": 23,
+                  "value_not_in_quote": 0
+                },
+                "currency": {
+                  "precision": 1.0,
+                  "recall": 0.9565217391304348,
+                  "f1": 0.9777777777777777,
+                  "gold_has": 23,
+                  "gold_null": 0,
+                  "emitted": 22,
+                  "correct": 22,
+                  "false_fill": 0,
+                  "proposed": 22,
+                  "dropped": 0,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 0,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 0,
+                  "kept": 22,
+                  "quote_words": 77,
+                  "kept_numeric_date": 0,
+                  "value_not_in_quote": 0
+                },
+                "recovery_amount": {
+                  "precision": 1.0,
+                  "recall": 1.0,
+                  "f1": 1.0,
+                  "gold_has": 11,
+                  "gold_null": 17,
+                  "emitted": 11,
+                  "correct": 11,
+                  "false_fill": 0,
+                  "unsupported": 0,
+                  "proposed": 11,
+                  "dropped": 0,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 0,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 0,
+                  "kept": 11,
+                  "quote_words": 48,
+                  "kept_numeric_date": 11,
+                  "value_not_in_quote": 1
+                },
+                "business_line": {
+                  "precision": 0.6,
+                  "recall": 0.25,
+                  "f1": 0.35294117647058826,
+                  "gold_has": 24,
+                  "gold_null": 4,
+                  "emitted": 10,
+                  "correct": 6,
+                  "false_fill": 0,
+                  "proposed": 10,
+                  "dropped": 1,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 1,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 1,
+                  "kept": 9,
+                  "quote_words": 74,
+                  "kept_numeric_date": 0,
+                  "value_not_in_quote": 0
+                },
+                "cause": {
+                  "precision": 0.96,
+                  "recall": 0.96,
+                  "f1": 0.96,
+                  "gold_has": 25,
+                  "gold_null": 3,
+                  "emitted": 25,
+                  "correct": 24,
+                  "false_fill": 0,
+                  "proposed": 25,
+                  "dropped": 0,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 0,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 0,
+                  "kept": 25,
+                  "quote_words": 219,
+                  "kept_numeric_date": 0,
+                  "value_not_in_quote": 0
+                }
+              },
+              "proposed": 125,
+              "dropped": 3,
+              "drop_rate": 0.024,
+              "dropped_no_quote": 0,
+              "dropped_not_verbatim": 3,
+              "dropped_lenient_ok": 0,
+              "dropped_correct": 2,
+              "dropped_correct_share": 0.6666666666666666,
+              "mean_quote_words": 7.176,
+              "kept_value_not_in_quote": 4,
+              "kept_value_not_in_quote_rate": 0.06060606060606061,
+              "sec_per_narrative": 27.2815,
+              "sec_mean": 440.26203571428573,
+              "output_tokens": 202.75,
+              "errors": 0,
+              "truncated": 0
+            }
+          }
+        },
+        "fmt-schema_anc-on_t-0.7|on": {
+          "format": "schema",
+          "anchor_arm": "on",
+          "temperature": 0.7,
+          "seeds": [
+            42
+          ],
+          "n_total": 28,
+          "mean": {
+            "precision": {
+              "mean": 0.9391304347826087,
+              "sd": null
+            },
+            "recall": {
+              "mean": 0.7397260273972602,
+              "sd": null
+            },
+            "f1": {
+              "mean": 0.8275862068965517,
+              "sd": null
+            },
+            "hallucination_rate": {
+              "mean": 0.0,
+              "sd": null
+            },
+            "false_fill_rate": {
+              "mean": 0.044444444444444446,
+              "sd": null
+            },
+            "drop_rate": {
+              "mean": 0.049586776859504134,
+              "sd": null
+            },
+            "dropped_correct_share": {
+              "mean": 0.8333333333333334,
+              "sd": null
+            },
+            "event_type_macro_f1": {
+              "mean": 0.51859410430839,
+              "sd": null
+            },
+            "event_type_accuracy": {
+              "mean": 0.5357142857142857,
+              "sd": null
+            },
+            "schema_failure_rate": {
+              "mean": 0.0,
+              "sd": null
+            },
+            "unparsed_rate": {
+              "mean": 0.0,
+              "sd": null
+            },
+            "mean_quote_words": {
+              "mean": 7.206611570247934,
+              "sd": null
+            },
+            "kept_value_not_in_quote_rate": {
+              "mean": 0.11864406779661017,
+              "sd": null
+            },
+            "sec_per_narrative": {
+              "mean": 27.8475,
+              "sd": null
+            },
+            "output_tokens": {
+              "mean": 201.46428571428572,
+              "sd": null
+            }
+          },
+          "per_seed": {
+            "42": {
+              "n": 28,
+              "precision": 0.9391304347826087,
+              "recall": 0.7397260273972602,
+              "f1": 0.8275862068965517,
+              "emitted": 115,
+              "correct": 108,
+              "gold_has": 146,
+              "hallucination_rate": 0.0,
+              "hallucinated_values": 0,
+              "numeric_date_emitted": 59,
+              "false_fill_rate": 0.044444444444444446,
+              "false_fills": 2,
+              "gold_null_slots": 45,
+              "event_type_accuracy": 0.5357142857142857,
+              "event_type_macro_f1": 0.51859410430839,
+              "event_type_support": {
+                "Internal Fraud": 4,
+                "External Fraud": 4,
+                "Employment Practices and Workplace Safety": 4,
+                "Clients, Products and Business Practices": 4,
+                "Damage to Physical Assets": 4,
+                "Business Disruption and System Failures": 4,
+                "Execution, Delivery and Process Management": 4
+              },
+              "schema_failure_rate": 0.0,
+              "unparsed_rate": 0.0,
+              "per_field": {
+                "event_date": {
+                  "precision": 1.0,
+                  "recall": 0.5,
+                  "f1": 0.6666666666666666,
+                  "gold_has": 24,
+                  "gold_null": 4,
+                  "emitted": 12,
+                  "correct": 12,
+                  "false_fill": 0,
+                  "unsupported": 0,
+                  "proposed": 12,
+                  "dropped": 0,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 0,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 0,
+                  "kept": 12,
+                  "quote_words": 244,
+                  "kept_numeric_date": 12,
+                  "value_not_in_quote": 0
+                },
+                "discovery_date": {
+                  "precision": 0.8823529411764706,
+                  "recall": 0.9375,
+                  "f1": 0.9090909090909091,
+                  "gold_has": 16,
+                  "gold_null": 12,
+                  "emitted": 17,
+                  "correct": 15,
+                  "false_fill": 2,
+                  "unsupported": 0,
+                  "proposed": 19,
+                  "dropped": 2,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 2,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 1,
+                  "kept": 17,
+                  "quote_words": 127,
+                  "kept_numeric_date": 17,
+                  "value_not_in_quote": 6
+                },
+                "gross_loss_amount": {
+                  "precision": 1.0,
+                  "recall": 0.8695652173913043,
+                  "f1": 0.9302325581395349,
+                  "gold_has": 23,
+                  "gold_null": 5,
+                  "emitted": 20,
+                  "correct": 20,
+                  "false_fill": 0,
+                  "unsupported": 0,
+                  "proposed": 21,
+                  "dropped": 1,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 1,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 1,
+                  "kept": 20,
+                  "quote_words": 88,
+                  "kept_numeric_date": 20,
+                  "value_not_in_quote": 0
+                },
+                "currency": {
+                  "precision": 1.0,
+                  "recall": 0.8695652173913043,
+                  "f1": 0.9302325581395349,
+                  "gold_has": 23,
+                  "gold_null": 0,
+                  "emitted": 20,
+                  "correct": 20,
+                  "false_fill": 0,
+                  "proposed": 20,
+                  "dropped": 0,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 0,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 0,
+                  "kept": 20,
+                  "quote_words": 63,
+                  "kept_numeric_date": 0,
+                  "value_not_in_quote": 0
+                },
+                "recovery_amount": {
+                  "precision": 1.0,
+                  "recall": 0.9090909090909091,
+                  "f1": 0.9523809523809523,
+                  "gold_has": 11,
+                  "gold_null": 17,
+                  "emitted": 10,
+                  "correct": 10,
+                  "false_fill": 0,
+                  "unsupported": 0,
+                  "proposed": 11,
+                  "dropped": 1,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 1,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 1,
+                  "kept": 10,
+                  "quote_words": 52,
+                  "kept_numeric_date": 10,
+                  "value_not_in_quote": 1
+                },
+                "business_line": {
+                  "precision": 0.5454545454545454,
+                  "recall": 0.25,
+                  "f1": 0.34285714285714286,
+                  "gold_has": 24,
+                  "gold_null": 4,
+                  "emitted": 11,
+                  "correct": 6,
+                  "false_fill": 0,
+                  "proposed": 13,
+                  "dropped": 2,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 2,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 2,
+                  "kept": 11,
+                  "quote_words": 63,
+                  "kept_numeric_date": 0,
+                  "value_not_in_quote": 0
+                },
+                "cause": {
+                  "precision": 1.0,
+                  "recall": 1.0,
+                  "f1": 1.0,
+                  "gold_has": 25,
+                  "gold_null": 3,
+                  "emitted": 25,
+                  "correct": 25,
+                  "false_fill": 0,
+                  "proposed": 25,
+                  "dropped": 0,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 0,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 0,
+                  "kept": 25,
+                  "quote_words": 235,
+                  "kept_numeric_date": 0,
+                  "value_not_in_quote": 0
+                }
+              },
+              "proposed": 121,
+              "dropped": 6,
+              "drop_rate": 0.049586776859504134,
+              "dropped_no_quote": 0,
+              "dropped_not_verbatim": 6,
+              "dropped_lenient_ok": 0,
+              "dropped_correct": 5,
+              "dropped_correct_share": 0.8333333333333334,
+              "mean_quote_words": 7.206611570247934,
+              "kept_value_not_in_quote": 7,
+              "kept_value_not_in_quote_rate": 0.11864406779661017,
+              "sec_per_narrative": 27.8475,
+              "sec_mean": 29.42325,
+              "output_tokens": 201.46428571428572,
+              "errors": 0,
+              "truncated": 0
+            }
+          }
+        },
+        "fmt-schema_anc-on_t-0.7|quotes_only": {
+          "format": "schema",
+          "anchor_arm": "quotes_only",
+          "temperature": 0.7,
+          "seeds": [
+            42
+          ],
+          "n_total": 28,
+          "mean": {
+            "precision": {
+              "mean": 0.9338842975206612,
+              "sd": null
+            },
+            "recall": {
+              "mean": 0.773972602739726,
+              "sd": null
+            },
+            "f1": {
+              "mean": 0.846441947565543,
+              "sd": null
+            },
+            "hallucination_rate": {
+              "mean": 0.0,
+              "sd": null
+            },
+            "false_fill_rate": {
+              "mean": 0.06666666666666667,
+              "sd": null
+            },
+            "drop_rate": {
+              "mean": 0.049586776859504134,
+              "sd": null
+            },
+            "dropped_correct_share": {
+              "mean": 0.8333333333333334,
+              "sd": null
+            },
+            "event_type_macro_f1": {
+              "mean": 0.51859410430839,
+              "sd": null
+            },
+            "event_type_accuracy": {
+              "mean": 0.5357142857142857,
+              "sd": null
+            },
+            "schema_failure_rate": {
+              "mean": 0.0,
+              "sd": null
+            },
+            "unparsed_rate": {
+              "mean": 0.0,
+              "sd": null
+            },
+            "mean_quote_words": {
+              "mean": 7.206611570247934,
+              "sd": null
+            },
+            "kept_value_not_in_quote_rate": {
+              "mean": 0.11864406779661017,
+              "sd": null
+            },
+            "sec_per_narrative": {
+              "mean": 27.8475,
+              "sd": null
+            },
+            "output_tokens": {
+              "mean": 201.46428571428572,
+              "sd": null
+            }
+          },
+          "per_seed": {
+            "42": {
+              "n": 28,
+              "precision": 0.9338842975206612,
+              "recall": 0.773972602739726,
+              "f1": 0.846441947565543,
+              "emitted": 121,
+              "correct": 113,
+              "gold_has": 146,
+              "hallucination_rate": 0.0,
+              "hallucinated_values": 0,
+              "numeric_date_emitted": 63,
+              "false_fill_rate": 0.06666666666666667,
+              "false_fills": 3,
+              "gold_null_slots": 45,
+              "event_type_accuracy": 0.5357142857142857,
+              "event_type_macro_f1": 0.51859410430839,
+              "event_type_support": {
+                "Internal Fraud": 4,
+                "External Fraud": 4,
+                "Employment Practices and Workplace Safety": 4,
+                "Clients, Products and Business Practices": 4,
+                "Damage to Physical Assets": 4,
+                "Business Disruption and System Failures": 4,
+                "Execution, Delivery and Process Management": 4
+              },
+              "schema_failure_rate": 0.0,
+              "unparsed_rate": 0.0,
+              "per_field": {
+                "event_date": {
+                  "precision": 1.0,
+                  "recall": 0.5,
+                  "f1": 0.6666666666666666,
+                  "gold_has": 24,
+                  "gold_null": 4,
+                  "emitted": 12,
+                  "correct": 12,
+                  "false_fill": 0,
+                  "unsupported": 0,
+                  "proposed": 12,
+                  "dropped": 0,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 0,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 0,
+                  "kept": 12,
+                  "quote_words": 244,
+                  "kept_numeric_date": 12,
+                  "value_not_in_quote": 0
+                },
+                "discovery_date": {
+                  "precision": 0.8421052631578947,
+                  "recall": 1.0,
+                  "f1": 0.9142857142857143,
+                  "gold_has": 16,
+                  "gold_null": 12,
+                  "emitted": 19,
+                  "correct": 16,
+                  "false_fill": 3,
+                  "unsupported": 0,
+                  "proposed": 19,
+                  "dropped": 2,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 2,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 1,
+                  "kept": 17,
+                  "quote_words": 127,
+                  "kept_numeric_date": 17,
+                  "value_not_in_quote": 6
+                },
+                "gross_loss_amount": {
+                  "precision": 1.0,
+                  "recall": 0.9130434782608695,
+                  "f1": 0.9545454545454545,
+                  "gold_has": 23,
+                  "gold_null": 5,
+                  "emitted": 21,
+                  "correct": 21,
+                  "false_fill": 0,
+                  "unsupported": 0,
+                  "proposed": 21,
+                  "dropped": 1,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 1,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 1,
+                  "kept": 20,
+                  "quote_words": 88,
+                  "kept_numeric_date": 20,
+                  "value_not_in_quote": 0
+                },
+                "currency": {
+                  "precision": 1.0,
+                  "recall": 0.8695652173913043,
+                  "f1": 0.9302325581395349,
+                  "gold_has": 23,
+                  "gold_null": 0,
+                  "emitted": 20,
+                  "correct": 20,
+                  "false_fill": 0,
+                  "proposed": 20,
+                  "dropped": 0,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 0,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 0,
+                  "kept": 20,
+                  "quote_words": 63,
+                  "kept_numeric_date": 0,
+                  "value_not_in_quote": 0
+                },
+                "recovery_amount": {
+                  "precision": 1.0,
+                  "recall": 1.0,
+                  "f1": 1.0,
+                  "gold_has": 11,
+                  "gold_null": 17,
+                  "emitted": 11,
+                  "correct": 11,
+                  "false_fill": 0,
+                  "unsupported": 0,
+                  "proposed": 11,
+                  "dropped": 1,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 1,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 1,
+                  "kept": 10,
+                  "quote_words": 52,
+                  "kept_numeric_date": 10,
+                  "value_not_in_quote": 1
+                },
+                "business_line": {
+                  "precision": 0.6153846153846154,
+                  "recall": 0.3333333333333333,
+                  "f1": 0.43243243243243246,
+                  "gold_has": 24,
+                  "gold_null": 4,
+                  "emitted": 13,
+                  "correct": 8,
+                  "false_fill": 0,
+                  "proposed": 13,
+                  "dropped": 2,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 2,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 2,
+                  "kept": 11,
+                  "quote_words": 63,
+                  "kept_numeric_date": 0,
+                  "value_not_in_quote": 0
+                },
+                "cause": {
+                  "precision": 1.0,
+                  "recall": 1.0,
+                  "f1": 1.0,
+                  "gold_has": 25,
+                  "gold_null": 3,
+                  "emitted": 25,
+                  "correct": 25,
+                  "false_fill": 0,
+                  "proposed": 25,
+                  "dropped": 0,
+                  "dropped_no_quote": 0,
+                  "dropped_not_verbatim": 0,
+                  "dropped_lenient_ok": 0,
+                  "dropped_correct": 0,
+                  "kept": 25,
+                  "quote_words": 235,
+                  "kept_numeric_date": 0,
+                  "value_not_in_quote": 0
+                }
+              },
+              "proposed": 121,
+              "dropped": 6,
+              "drop_rate": 0.049586776859504134,
+              "dropped_no_quote": 0,
+              "dropped_not_verbatim": 6,
+              "dropped_lenient_ok": 0,
+              "dropped_correct": 5,
+              "dropped_correct_share": 0.8333333333333334,
+              "mean_quote_words": 7.206611570247934,
+              "kept_value_not_in_quote": 7,
+              "kept_value_not_in_quote_rate": 0.11864406779661017,
+              "sec_per_narrative": 27.8475,
+              "sec_mean": 29.42325,
+              "output_tokens": 201.46428571428572,
+              "errors": 0,
+              "truncated": 0
+            }
+          }
+        }
+      }
+    }
+  }
+}

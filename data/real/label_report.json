@@ -1,0 +1,31 @@
+{
+  "labelled": 110,
+  "excluded": 0,
+  "not_yet_labelled": 0,
+  "label_sources": {
+    "AI assistant pre-label": 110
+  },
+  "checked_by_author": 0,
+  "confidence": {
+    "medium": 28,
+    "low": 27,
+    "high": 55
+  },
+  "event_types": {
+    "Clients, Products and Business Practices": 98,
+    "Execution, Delivery and Process Management": 11,
+    "Internal Fraud": 1
+  },
+  "business_lines": {
+    "(not stated)": 33,
+    "Corporate Finance": 6,
+    "Trading and Sales": 20,
+    "Commercial Banking": 4,
+    "Retail Banking": 22,
+    "Retail Brokerage": 21,
+    "Payment and Settlement": 1,
+    "Asset Management": 2,
+    "Agency Services": 1
+  },
+  "problems": []
+}

@@ -1,0 +1,232 @@
+{
+  "model": {
+    "model": "qwen2.5:3b",
+    "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "size_bytes": 1929912432,
+    "parameter_size": "3.1B",
+    "quantization": "Q4_K_M",
+    "family": "qwen2"
+  },
+  "ollama_version": "0.40.21",
+  "dataset": "synthetic",
+  "seeds": [
+    42
+  ],
+  "per_type": 8,
+  "num_predict": 400,
+  "num_ctx": 2048,
+  "settings": [
+    {
+      "id": "fmt-free_anc-off_t-0",
+      "format": "free",
+      "anchor": "off",
+      "temperature": 0.0,
+      "prompt_hash": "cf79dace35fd2916"
+    },
+    {
+      "id": "fmt-free_anc-off_t-0.7",
+      "format": "free",
+      "anchor": "off",
+      "temperature": 0.7,
+      "prompt_hash": "cf79dace35fd2916"
+    },
+    {
+      "id": "fmt-free_anc-on_t-0",
+      "format": "free",
+      "anchor": "on",
+      "temperature": 0.0,
+      "prompt_hash": "ed08527c423cfe10"
+    },
+    {
+      "id": "fmt-free_anc-on_t-0.7",
+      "format": "free",
+      "anchor": "on",
+      "temperature": 0.7,
+      "prompt_hash": "ed08527c423cfe10"
+    },
+    {
+      "id": "fmt-schema_anc-off_t-0",
+      "format": "schema",
+      "anchor": "off",
+      "temperature": 0.0,
+      "prompt_hash": "f8775bcf31a035de"
+    },
+    {
+      "id": "fmt-schema_anc-off_t-0.7",
+      "format": "schema",
+      "anchor": "off",
+      "temperature": 0.7,
+      "prompt_hash": "f8775bcf31a035de"
+    },
+    {
+      "id": "fmt-schema_anc-on_t-0",
+      "format": "schema",
+      "anchor": "on",
+      "temperature": 0.0,
+      "prompt_hash": "578b16c9d8d5fbd6"
+    },
+    {
+      "id": "fmt-schema_anc-on_t-0.7",
+      "format": "schema",
+      "anchor": "on",
+      "temperature": 0.7,
+      "prompt_hash": "578b16c9d8d5fbd6"
+    }
+  ],
+  "started": "2026-12-12T15:23:56",
+  "history": [
+    {
+      "model": {
+        "model": "qwen2.5:3b",
+        "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+        "size_bytes": 1929912432,
+        "parameter_size": "3.1B",
+        "quantization": "Q4_K_M",
+        "family": "qwen2"
+      },
+      "ollama_version": "0.40.16",
+      "seeds": [
+        42
+      ],
+      "per_type": 4,
+      "num_predict": 400,
+      "num_ctx": 2048,
+      "settings": [
+        {
+          "id": "fmt-free_anc-off_t-0",
+          "format": "free",
+          "anchor": "off",
+          "temperature": 0.0,
+          "prompt_hash": "cf79dace35fd2916"
+        },
+        {
+          "id": "fmt-free_anc-off_t-0.7",
+          "format": "free",
+          "anchor": "off",
+          "temperature": 0.7,
+          "prompt_hash": "cf79dace35fd2916"
+        },
+        {
+          "id": "fmt-free_anc-on_t-0",
+          "format": "free",
+          "anchor": "on",
+          "temperature": 0.0,
+          "prompt_hash": "ed08527c423cfe10"
+        },
+        {
+          "id": "fmt-free_anc-on_t-0.7",
+          "format": "free",
+          "anchor": "on",
+          "temperature": 0.7,
+          "prompt_hash": "ed08527c423cfe10"
+        },
+        {
+          "id": "fmt-schema_anc-off_t-0",
+          "format": "schema",
+          "anchor": "off",
+          "temperature": 0.0,
+          "prompt_hash": "f8775bcf31a035de"
+        },
+        {
+          "id": "fmt-schema_anc-off_t-0.7",
+          "format": "schema",
+          "anchor": "off",
+          "temperature": 0.7,
+          "prompt_hash": "f8775bcf31a035de"
+        },
+        {
+          "id": "fmt-schema_anc-on_t-0",
+          "format": "schema",
+          "anchor": "on",
+          "temperature": 0.0,
+          "prompt_hash": "578b16c9d8d5fbd6"
+        },
+        {
+          "id": "fmt-schema_anc-on_t-0.7",
+          "format": "schema",
+          "anchor": "on",
+          "temperature": 0.7,
+          "prompt_hash": "578b16c9d8d5fbd6"
+        }
+      ],
+      "started": "2026-11-16T02:24:54"
+    },
+    {
+      "model": {
+        "model": "qwen2.5:3b",
+        "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+        "size_bytes": 1929912432,
+        "parameter_size": "3.1B",
+        "quantization": "Q4_K_M",
+        "family": "qwen2"
+      },
+      "ollama_version": "0.40.21",
+      "dataset": "synthetic",
+      "seeds": [
+        42
+      ],
+      "per_type": 8,
+      "num_predict": 400,
+      "num_ctx": 2048,
+      "settings": [
+        {
+          "id": "fmt-free_anc-off_t-0",
+          "format": "free",
+          "anchor": "off",
+          "temperature": 0.0,
+          "prompt_hash": "cf79dace35fd2916"
+        },
+        {
+          "id": "fmt-free_anc-off_t-0.7",
+          "format": "free",
+          "anchor": "off",
+          "temperature": 0.7,
+          "prompt_hash": "cf79dace35fd2916"
+        },
+        {
+          "id": "fmt-free_anc-on_t-0",
+          "format": "free",
+          "anchor": "on",
+          "temperature": 0.0,
+          "prompt_hash": "ed08527c423cfe10"
+        },
+        {
+          "id": "fmt-free_anc-on_t-0.7",
+          "format": "free",
+          "anchor": "on",
+          "temperature": 0.7,
+          "prompt_hash": "ed08527c423cfe10"
+        },
+        {
+          "id": "fmt-schema_anc-off_t-0",
+          "format": "schema",
+          "anchor": "off",
+          "temperature": 0.0,
+          "prompt_hash": "f8775bcf31a035de"
+        },
+        {
+          "id": "fmt-schema_anc-off_t-0.7",
+          "format": "schema",
+          "anchor": "off",
+          "temperature": 0.7,
+          "prompt_hash": "f8775bcf31a035de"
+        },
+        {
+          "id": "fmt-schema_anc-on_t-0",
+          "format": "schema",
+          "anchor": "on",
+          "temperature": 0.0,
+          "prompt_hash": "578b16c9d8d5fbd6"
+        },
+        {
+          "id": "fmt-schema_anc-on_t-0.7",
+          "format": "schema",
+          "anchor": "on",
+          "temperature": 0.7,
+          "prompt_hash": "578b16c9d8d5fbd6"
+        }
+      ],
+      "started": "2026-12-12T14:42:47"
+    }
+  ]
+}
