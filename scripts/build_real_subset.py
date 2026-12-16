@@ -95,7 +95,8 @@ def write_sheet(rows, path, last_step="8. When done, run: python scripts/import_
     dv_et = DataValidation(type="list", formula1="=lists!$A$1:$A$%d" % len(EVENT_TYPES), allow_blank=True)
     dv_bl = DataValidation(type="list", formula1="=lists!$B$1:$B$%d" % len(BUSINESS_LINES), allow_blank=True)
     dv_ex = DataValidation(type="list", formula1='"Y"', allow_blank=True)
-    for dv, col in ((dv_ex, "D"), (dv_bl, "J"), (dv_et, "L")):
+    dv_cur = DataValidation(type="list", formula1='"GBP,USD"', allow_blank=True)
+    for dv, col in ((dv_ex, "D"), (dv_cur, "H"), (dv_bl, "J"), (dv_et, "L")):
         ws.add_data_validation(dv)
         dv.add("%s2:%s%d" % (col, col, n))
 

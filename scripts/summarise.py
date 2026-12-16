@@ -10,6 +10,11 @@ reply against the gold record and writes
     results/tables/<tag>_fields.csv       per-field precision/recall/F1
     results/figures/<tag>_<model>_prf.png and _risk.png
 
+A seed is reported only when it is complete: every model has the same number
+of stored replies for it in every setting that was run. A seed that is still
+running is left out, so every model is scored on the same narratives.
+--seeds overrides this choice.
+
 For anchor-on settings a third arm is reported, "quotes_only": the same
 replies scored without applying the rule. It separates the effect of asking
 for quotes from the effect of dropping unanchored values.
@@ -56,11 +61,37 @@ def score_file(path, gold, anchor_prompt, apply_gate):
     return m
 
 
+def complete_seeds(base):
+    """Seeds for which every model holds the same number of replies in every setting that was run."""
+    counts = {}                                   # seed -> list of reply counts, one per model and setting
+    cells = 0
+    for slug in sorted(os.listdir(base)):
+        mdir = os.path.join(base, slug)
+        if not os.path.isdir(mdir):
+            continue
+        for s in config.all_settings():
+            sdir = os.path.join(mdir, s["id"])
+            if not os.path.isdir(sdir):
+                continue
+            cells += 1
+            for fn in os.listdir(sdir):
+                seed = int(fn.split("_")[1].split(".")[0])
+                counts.setdefault(seed, []).append(sum(1 for _ in open(os.path.join(sdir, fn), encoding="utf-8")))
+    done = sorted(seed for seed, c in counts.items() if len(c) == cells and len(set(c)) == 1)
+    return done, sorted(set(counts) - set(done))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--tag", default="main")
+    ap.add_argument("--seeds", type=int, nargs="*", default=None,
+                    help="seeds to report; default: every seed that is complete for all models")
     args = ap.parse_args()
     base = os.path.join(config.RUNS_DIR, args.tag)
+    use, partial = complete_seeds(base)
+    if args.seeds is not None:
+        use, partial = sorted(args.seeds), []
+    print("seeds reported: %s%s" % (use, " | still running, left out: %s" % partial if partial else ""))
     gold = {}
     for seed in config.SEEDS:
         for r in config.read_jsonl(config.syn_path(seed)):
@@ -71,7 +102,7 @@ def main():
         for r in config.read_jsonl(real_path):
             gold[r["id"]] = r
 
-    summary = {"tag": args.tag, "models": {}}
+    summary = {"tag": args.tag, "seeds_reported": use, "seeds_left_out": partial, "models": {}}
     table, field_rows = [], []
     for slug in sorted(os.listdir(base)):
         mdir = os.path.join(base, slug)
@@ -91,6 +122,8 @@ def main():
                 per_seed = {}
                 for fn in sorted(os.listdir(sdir)):
                     seed = int(fn.split("_")[1].split(".")[0])
+                    if seed not in use:
+                        continue
                     per_seed[seed] = score_file(os.path.join(sdir, fn), gold, s["anchor"] == "on", apply_gate)
                 agg = {}
                 for k in KEYS:

@@ -11,7 +11,9 @@ There are two sheets with the same columns:
 
 Default: the hand sheet is used as soon as every row in it is labelled or
 excluded. Until then the assistant sheet is used, so the test set never holds
-only a part of the notices.
+only a part of the notices. A hand sheet whose labels and notes are the same as
+the assistant's, cell for cell, is a copy and not a separate labelling pass, so
+it is never used as the test set.
 
 Output: data/real/real_labelled.jsonl   same record layout as the synthetic data
         data/real/label_report.json     counts and every problem found
@@ -112,6 +114,25 @@ def load_sheet(path, default_source):
     return out, problems, skipped, unlabelled
 
 
+def is_copy(hand, assistant):
+    """True when the hand records repeat the assistant's labels and free-text notes.
+
+    Nine rows in ten are enough: the assistant sheet changes a little when the author corrects
+    cells in it, and a hand sheet that was copied from it earlier must still be recognised.
+    Two people who label separately do not write the same notes and cause phrases.
+    """
+    other = {x["id"]: x for x in assistant}
+    if not hand or any(x["id"] not in other for x in hand):
+        return False
+    free_text = sum(1 for x in hand if x["notes"] or x["gold"]["cause"])
+    same = sum(1 for x in hand if x["gold"] == other[x["id"]]["gold"] and x["notes"] == other[x["id"]]["notes"])
+    return free_text >= 10 and same >= 0.9 * len(hand)
+
+
+COPY_MESSAGE = ("hand_labels.xlsx repeats the assistant's labels and notes, so it is a copy and not a separate "
+                "labelling pass")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--sheet", choices=["auto", "hand", "assistant"], default="auto")
@@ -132,6 +153,11 @@ def main():
                 if use == "hand":
                     sys.exit("the hand sheet is not complete, so the test set was left as it is")
                 print("the hand sheet is not complete yet: using the assistant sheet")
+                use = "assistant"
+            elif is_copy(out, load_sheet(ASSISTANT_SHEET, "author")[0]):
+                if use == "hand":
+                    sys.exit(COPY_MESSAGE + "; the test set was left as it is")
+                print(COPY_MESSAGE + ": using the assistant sheet")
                 use = "assistant"
             else:
                 use = "hand"

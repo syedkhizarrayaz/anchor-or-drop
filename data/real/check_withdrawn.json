@@ -1,0 +1,956 @@
+{
+ "note": "Entries of the author in check_sheet.xlsx that are not copied into the labels, with the reason. 'open' entries wait for the author's decision.",
+ "entries": [
+  {
+   "id": "fca-2024-24",
+   "order": 1,
+   "field": "event_date",
+   "entered": "17/05/2024",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2024-24",
+   "order": 1,
+   "field": "discovery_date",
+   "entered": "17/05/2024",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2022-10",
+   "order": 2,
+   "field": "event_date",
+   "entered": "2022-04-10",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2022-10",
+   "order": 2,
+   "field": "discovery_date",
+   "entered": "2022-04-10",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2022-02",
+   "order": 3,
+   "field": "event_date",
+   "entered": "2022-12-12",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2022-02",
+   "order": 3,
+   "field": "discovery_date",
+   "entered": "2022-12-12",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2024-13",
+   "order": 4,
+   "field": "event_date",
+   "entered": "27/09/2024",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2024-13",
+   "order": 4,
+   "field": "discovery_date",
+   "entered": "27/09/2024",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "occ-2023-78",
+   "order": 5,
+   "field": "event_date",
+   "entered": "25/07/2023",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "occ-2023-78",
+   "order": 5,
+   "field": "discovery_date",
+   "entered": "25/07/2023",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2022-16",
+   "order": 6,
+   "field": "event_date",
+   "entered": "2022-09-06",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2022-16",
+   "order": 6,
+   "field": "discovery_date",
+   "entered": "2022-09-06",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2024-19",
+   "order": 7,
+   "field": "event_date",
+   "entered": "26/07/2024",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2024-19",
+   "order": 7,
+   "field": "discovery_date",
+   "entered": "26/07/2024",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2025-04",
+   "order": 8,
+   "field": "event_date",
+   "entered": "13/10/2025",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2025-04",
+   "order": 8,
+   "field": "discovery_date",
+   "entered": "13/10/2025",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2025-12",
+   "order": 9,
+   "field": "event_date",
+   "entered": "14/07/2025",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2025-12",
+   "order": 9,
+   "field": "discovery_date",
+   "entered": "14/07/2025",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2025-12",
+   "order": 9,
+   "field": "business_line",
+   "entered": "Commercial Banking",
+   "reason": "the text holds none of the sector words of Section 6 of the guide for this line, or the guide leaves this sector empty"
+  },
+  {
+   "id": "fca-2023-01",
+   "order": 10,
+   "field": "event_date",
+   "entered": "30/11/2023",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2023-01",
+   "order": 10,
+   "field": "discovery_date",
+   "entered": "30/11/2023",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2023-01",
+   "order": 10,
+   "field": "business_line",
+   "entered": "Commercial Banking",
+   "reason": "the text holds none of the sector words of Section 6 of the guide for this line, or the guide leaves this sector empty"
+  },
+  {
+   "id": "occ-2022-25",
+   "order": 11,
+   "field": "event_date",
+   "entered": "17/03/2022",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "occ-2022-25",
+   "order": 11,
+   "field": "discovery_date",
+   "entered": "17/03/2022",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "occ-2022-25",
+   "order": 11,
+   "field": "business_line",
+   "entered": "Commercial Banking",
+   "reason": "the text holds none of the sector words of Section 6 of the guide for this line, or the guide leaves this sector empty"
+  },
+  {
+   "id": "fca-2025-06",
+   "order": 12,
+   "field": "event_date",
+   "entered": "2025-05-08",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2025-06",
+   "order": 12,
+   "field": "discovery_date",
+   "entered": "2025-05-08",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2023-05",
+   "order": 13,
+   "field": "event_date",
+   "entered": "2023-02-10",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2023-05",
+   "order": 13,
+   "field": "discovery_date",
+   "entered": "2023-02-10",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2023-07",
+   "order": 14,
+   "field": "event_date",
+   "entered": "13/07/2023",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2023-07",
+   "order": 14,
+   "field": "discovery_date",
+   "entered": "13/07/2023",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2024-26",
+   "order": 15,
+   "field": "event_date",
+   "entered": "2024-11-03",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2024-26",
+   "order": 15,
+   "field": "discovery_date",
+   "entered": "2024-11-03",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2024-21",
+   "order": 16,
+   "field": "event_date",
+   "entered": "23/07/2024",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2024-21",
+   "order": 16,
+   "field": "discovery_date",
+   "entered": "23/07/2024",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2024-25",
+   "order": 17,
+   "field": "event_date",
+   "entered": "22/04/2024",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2024-25",
+   "order": 17,
+   "field": "discovery_date",
+   "entered": "22/04/2024",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2024-25",
+   "order": 17,
+   "field": "business_line",
+   "entered": "Asset Management",
+   "reason": "the text holds none of the sector words of Section 6 of the guide for this line, or the guide leaves this sector empty"
+  },
+  {
+   "id": "fca-2025-20",
+   "order": 18,
+   "field": "event_date",
+   "entered": "20/03/2025",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2025-20",
+   "order": 18,
+   "field": "discovery_date",
+   "entered": "20/03/2025",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2025-20",
+   "order": 18,
+   "field": "recovery_amount",
+   "entered": "2773770",
+   "reason": "the figure is not written in the text of the notice"
+  },
+  {
+   "id": "fca-2025-20",
+   "order": 18,
+   "field": "business_line",
+   "entered": "Trading and Sales",
+   "reason": "the text holds none of the sector words of Section 6 of the guide for this line, or the guide leaves this sector empty"
+  },
+  {
+   "id": "fca-2025-20",
+   "order": 18,
+   "field": "cause",
+   "entered": "Inadequate systems and controls over trading volatility and disorderly market conditions",
+   "reason": "the phrase is not in the text word for word"
+  },
+  {
+   "id": "fca-2024-18",
+   "order": 19,
+   "field": "event_date",
+   "entered": "26/07/2024",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2024-18",
+   "order": 19,
+   "field": "discovery_date",
+   "entered": "26/07/2024",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2024-18",
+   "order": 19,
+   "field": "cause",
+   "entered": "Failure to act with integrity (breach of Statement of Principle 1)",
+   "reason": "the phrase is not in the text word for word"
+  },
+  {
+   "id": "fca-2024-15",
+   "order": 20,
+   "field": "event_date",
+   "entered": "16/08/2024",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2024-15",
+   "order": 20,
+   "field": "discovery_date",
+   "entered": "16/08/2024",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2024-15",
+   "order": 20,
+   "field": "business_line",
+   "entered": "Corporate Finance",
+   "reason": "the text holds none of the sector words of Section 6 of the guide for this line, or the guide leaves this sector empty"
+  },
+  {
+   "id": "fca-2024-12",
+   "order": 21,
+   "field": "event_date",
+   "entered": "2024-09-10",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2024-12",
+   "order": 21,
+   "field": "discovery_date",
+   "entered": "2024-09-10",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2024-10",
+   "order": 22,
+   "field": "event_date",
+   "entered": "27/10/2024",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2024-10",
+   "order": 22,
+   "field": "discovery_date",
+   "entered": "27/10/2024",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2024-10",
+   "order": 22,
+   "field": "business_line",
+   "entered": "Payment and Settlement",
+   "reason": "the text holds none of the sector words of Section 6 of the guide for this line, or the guide leaves this sector empty"
+  },
+  {
+   "id": "fca-2025-21",
+   "order": 23,
+   "field": "event_date",
+   "entered": "17/02/2025",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2025-21",
+   "order": 23,
+   "field": "discovery_date",
+   "entered": "17/02/2025",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2025-18",
+   "order": 24,
+   "field": "event_date",
+   "entered": "30/05/2025",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2025-18",
+   "order": 24,
+   "field": "discovery_date",
+   "entered": "30/05/2025",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2025-14",
+   "order": 25,
+   "field": "event_date",
+   "entered": "2025-10-07",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2025-14",
+   "order": 25,
+   "field": "discovery_date",
+   "entered": "2025-10-07",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2025-16",
+   "order": 26,
+   "field": "event_date",
+   "entered": "2025-02-07",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2025-16",
+   "order": 26,
+   "field": "discovery_date",
+   "entered": "2025-02-07",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2022-23",
+   "order": 27,
+   "field": "event_date",
+   "entered": "29/03/2022",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2022-23",
+   "order": 27,
+   "field": "discovery_date",
+   "entered": "29/03/2022",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2022-09",
+   "order": 28,
+   "field": "event_date",
+   "entered": "2022-04-10",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2022-09",
+   "order": 28,
+   "field": "discovery_date",
+   "entered": "2022-04-10",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2022-22",
+   "order": 29,
+   "field": "event_date",
+   "entered": "16/05/2022",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2022-22",
+   "order": 29,
+   "field": "discovery_date",
+   "entered": "16/05/2022",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2023-12",
+   "order": 30,
+   "field": "event_date",
+   "entered": "2023-10-01",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2023-12",
+   "order": 30,
+   "field": "discovery_date",
+   "entered": "2023-10-01",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2025-03",
+   "order": 31,
+   "field": "event_date",
+   "entered": "29/10/2025",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2025-03",
+   "order": 31,
+   "field": "discovery_date",
+   "entered": "29/10/2025",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2025-03",
+   "order": 31,
+   "field": "business_line",
+   "entered": "Retail Banking",
+   "reason": "the text holds none of the sector words of Section 6 of the guide for this line, or the guide leaves this sector empty"
+  },
+  {
+   "id": "fca-2023-08",
+   "order": 32,
+   "field": "event_date",
+   "entered": "2023-04-07",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2023-08",
+   "order": 32,
+   "field": "discovery_date",
+   "entered": "2023-04-07",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2022-11",
+   "order": 33,
+   "field": "event_date",
+   "entered": "19/08/2022",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2022-11",
+   "order": 33,
+   "field": "discovery_date",
+   "entered": "19/08/2022",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2025-02",
+   "order": 34,
+   "field": "event_date",
+   "entered": "2025-11-12",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2025-02",
+   "order": 34,
+   "field": "discovery_date",
+   "entered": "2025-11-12",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2025-02",
+   "order": 34,
+   "field": "business_line",
+   "entered": "Retail Banking",
+   "reason": "the text holds none of the sector words of Section 6 of the guide for this line, or the guide leaves this sector empty"
+  },
+  {
+   "id": "fca-2025-02",
+   "order": 34,
+   "field": "cause",
+   "entered": "Inadequate anti-financial crime systems and controls",
+   "reason": "the phrase is not in the text word for word"
+  },
+  {
+   "id": "fca-2025-15",
+   "order": 35,
+   "field": "event_date",
+   "entered": "2025-08-07",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2025-15",
+   "order": 35,
+   "field": "discovery_date",
+   "entered": "2025-08-07",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2025-15",
+   "order": 35,
+   "field": "cause",
+   "entered": "Inadequate anti-financial crime systems and controls",
+   "reason": "the phrase is not in the text word for word"
+  },
+  {
+   "id": "occ-2023-24",
+   "order": 36,
+   "field": "discovery_date",
+   "entered": "15/03/2023",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2025-10",
+   "order": 37,
+   "field": "event_date",
+   "entered": "25/07/2025",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2025-10",
+   "order": 37,
+   "field": "discovery_date",
+   "entered": "25/07/2025",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2025-10",
+   "order": 37,
+   "field": "business_line",
+   "entered": "Asset Management",
+   "reason": "the text holds none of the sector words of Section 6 of the guide for this line, or the guide leaves this sector empty"
+  },
+  {
+   "id": "fca-2022-07",
+   "order": 38,
+   "field": "event_date",
+   "entered": "2022-04-10",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2022-07",
+   "order": 38,
+   "field": "discovery_date",
+   "entered": "2022-04-10",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2024-04",
+   "order": 39,
+   "field": "event_date",
+   "entered": "25/11/2024",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2024-04",
+   "order": 39,
+   "field": "discovery_date",
+   "entered": "25/11/2024",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "occ-2025-3",
+   "order": 40,
+   "field": "event_date",
+   "entered": "14/01/2025",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "occ-2025-3",
+   "order": 40,
+   "field": "discovery_date",
+   "entered": "14/01/2025",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "occ-2025-3",
+   "order": 40,
+   "field": "gross_loss_amount",
+   "entered": "18500000",
+   "reason": "the figure is not written in the text of the notice"
+  },
+  {
+   "id": "occ-2025-3",
+   "order": 40,
+   "field": "business_line",
+   "entered": "Retail Banking",
+   "reason": "the text holds none of the sector words of Section 6 of the guide for this line, or the guide leaves this sector empty"
+  },
+  {
+   "id": "fca-2024-23",
+   "order": 41,
+   "field": "event_date",
+   "entered": "23/05/2024",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2024-23",
+   "order": 41,
+   "field": "discovery_date",
+   "entered": "23/05/2024",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "occ-2024-8",
+   "order": 42,
+   "field": "event_date",
+   "entered": "31/01/2024",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "occ-2024-8",
+   "order": 42,
+   "field": "discovery_date",
+   "entered": "31/01/2024",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "occ-2024-8",
+   "order": 42,
+   "field": "business_line",
+   "entered": "Asset Management",
+   "reason": "the text holds none of the sector words of Section 6 of the guide for this line, or the guide leaves this sector empty"
+  },
+  {
+   "id": "fca-2024-05",
+   "order": 43,
+   "field": "event_date",
+   "entered": "18/11/2024",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2024-05",
+   "order": 43,
+   "field": "discovery_date",
+   "entered": "18/11/2024",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2024-05",
+   "order": 43,
+   "field": "cause",
+   "entered": "Inadequate internal systems and risk controls over trading operations",
+   "reason": "the phrase is not in the text word for word"
+  },
+  {
+   "id": "fca-2024-22",
+   "order": 44,
+   "field": "event_date",
+   "entered": "19/06/2024",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2024-22",
+   "order": 44,
+   "field": "discovery_date",
+   "entered": "19/06/2024",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "occ-2020-5",
+   "order": 45,
+   "field": "event_date",
+   "entered": "21/01/2020",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "occ-2020-5",
+   "order": 45,
+   "field": "discovery_date",
+   "entered": "21/01/2020",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "occ-2020-101",
+   "order": 46,
+   "field": "event_date",
+   "entered": "2020-06-08",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "occ-2020-101",
+   "order": 46,
+   "field": "discovery_date",
+   "entered": "2020-06-08",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "occ-2020-101",
+   "order": 46,
+   "field": "business_line",
+   "entered": "Retail Banking",
+   "reason": "the text holds none of the sector words of Section 6 of the guide for this line, or the guide leaves this sector empty"
+  },
+  {
+   "id": "fca-2025-01",
+   "order": 47,
+   "field": "event_date",
+   "entered": "19/12/2025",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2025-01",
+   "order": 47,
+   "field": "discovery_date",
+   "entered": "19/12/2025",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2023-11",
+   "order": 48,
+   "field": "event_date",
+   "entered": "2023-11-01",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2023-11",
+   "order": 48,
+   "field": "discovery_date",
+   "entered": "2023-11-01",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2022-24",
+   "order": 49,
+   "field": "event_date",
+   "entered": "29/03/2022",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2022-24",
+   "order": 49,
+   "field": "discovery_date",
+   "entered": "29/03/2022",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2024-02",
+   "order": 50,
+   "field": "event_date",
+   "entered": "26/11/2024",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2024-02",
+   "order": 50,
+   "field": "discovery_date",
+   "entered": "26/11/2024",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2024-03",
+   "order": 51,
+   "field": "event_date",
+   "entered": "25/11/2024",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2024-03",
+   "order": 51,
+   "field": "discovery_date",
+   "entered": "25/11/2024",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2022-19",
+   "order": 52,
+   "field": "event_date",
+   "entered": "16/05/2022",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2022-19",
+   "order": 52,
+   "field": "discovery_date",
+   "entered": "16/05/2022",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2025-08",
+   "order": 53,
+   "field": "event_date",
+   "entered": "2025-05-08",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "fca-2025-08",
+   "order": 53,
+   "field": "discovery_date",
+   "entered": "2025-05-08",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found"
+  },
+  {
+   "id": "occ-2025-3",
+   "order": 40,
+   "field": "currency",
+   "entered": "USD",
+   "reason": "belongs to an amount that is not written in the text"
+  },
+  {
+   "id": "occ-2023-78",
+   "order": 5,
+   "field": "business_line",
+   "entered": "Commercial Banking",
+   "reason": "the text names small business customers and no sector; the guide leaves the business line empty when the text gives no sector",
+   "decided_by_author": "2026-12-15"
+  },
+  {
+   "id": "occ-2023-24",
+   "order": 36,
+   "field": "event_date",
+   "entered": "23/01/2020",
+   "reason": "a date of the proceedings, not of the conduct; the guide leaves it empty",
+   "decided_by_author": "2026-12-15"
+  },
+  {
+   "id": "fca-2025-01",
+   "order": 47,
+   "field": "business_line",
+   "entered": "Trading and Sales",
+   "reason": "the text names market abuse and no sector; the guide leaves the business line empty when the text gives no sector",
+   "decided_by_author": "2026-12-15"
+  },
+  {
+   "id": "fca-2024-02",
+   "order": 50,
+   "field": "business_line",
+   "entered": "Trading and Sales",
+   "reason": "the text names trading in closed periods by a PDMR and no sector; the guide leaves the business line empty when the text gives no sector",
+   "decided_by_author": "2026-12-15"
+  },
+  {
+   "id": "fca-2025-11",
+   "order": 96,
+   "field": "event_date",
+   "entered": "23/07/2025",
+   "reason": "the date of the notice; the guide leaves this field empty unless the text says when the conduct happened or when it was found",
+   "decided_by_author": "2026-12-16",
+   "decision": "the author asked on 16 Dec 2026 that entries of the second round which the guide does not allow be reverted"
+  },
+  {
+   "id": "fca-2025-11",
+   "order": 96,
+   "field": "discovery_date",
+   "entered": "26/06/2025",
+   "reason": "the date of the tribunal decision, a date of the proceedings; the guide leaves it empty",
+   "decided_by_author": "2026-12-16",
+   "decision": "the author asked on 16 Dec 2026 that entries of the second round which the guide does not allow be reverted"
+  },
+  {
+   "id": "occ-2021-10",
+   "order": 107,
+   "field": "business_line",
+   "entered": "Commercial Banking",
+   "reason": "the text names sales practices misconduct at the bank and no sector; the guide leaves the business line empty when the text gives no sector",
+   "decided_by_author": "2026-12-16",
+   "decision": "the author asked on 16 Dec 2026 that entries of the second round which the guide does not allow be reverted"
+  }
+ ],
+ "open": [],
+ "kept_after_review": [
+  {
+   "id": "occ-2023-24",
+   "field": "business_line",
+   "entered": "Retail Banking",
+   "reason": "the text names the Community Bank of the firm, which is its retail bank",
+   "decided_by_author": "2026-12-15"
+  }
+ ]
+}

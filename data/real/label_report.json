@@ -6,7 +6,7 @@
   "label_sources": {
     "AI assistant pre-label": 110
   },
-  "checked_by_author": 0,
+  "checked_by_author": 110,
   "confidence": {
     "medium": 28,
     "low": 27,
@@ -18,11 +18,11 @@
     "Internal Fraud": 1
   },
   "business_lines": {
-    "(not stated)": 33,
+    "(not stated)": 32,
     "Corporate Finance": 6,
     "Trading and Sales": 20,
     "Commercial Banking": 4,
-    "Retail Banking": 22,
+    "Retail Banking": 23,
     "Retail Brokerage": 21,
     "Payment and Settlement": 1,
     "Asset Management": 2,

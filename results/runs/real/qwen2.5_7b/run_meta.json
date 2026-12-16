@@ -1,0 +1,36 @@
+{
+  "model": {
+    "model": "qwen2.5:7b",
+    "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "size_bytes": 4683087332,
+    "parameter_size": "7.6B",
+    "quantization": "Q4_K_M",
+    "family": "qwen2"
+  },
+  "ollama_version": "0.40.22",
+  "dataset": "real",
+  "seeds": [
+    42
+  ],
+  "per_type": 8,
+  "num_predict": 400,
+  "num_ctx": 2048,
+  "settings": [
+    {
+      "id": "fmt-schema_anc-off_t-0",
+      "format": "schema",
+      "anchor": "off",
+      "temperature": 0.0,
+      "prompt_hash": "f8775bcf31a035de"
+    },
+    {
+      "id": "fmt-schema_anc-on_t-0",
+      "format": "schema",
+      "anchor": "on",
+      "temperature": 0.0,
+      "prompt_hash": "578b16c9d8d5fbd6"
+    }
+  ],
+  "started": "2026-12-14T16:53:18",
+  "history": []
+}

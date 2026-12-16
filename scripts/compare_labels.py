@@ -30,7 +30,8 @@ from openpyxl.styles import Alignment, Font, PatternFill
 
 from aod import config
 from aod.normalise import token_f1
-from import_real_labels import ASSISTANT_SHEET, HAND_SHEET, HAND_SOURCE, load_sheet
+from import_real_labels import (ASSISTANT_SHEET, COPY_MESSAGE, HAND_SHEET, HAND_SOURCE, is_copy,
+                                load_sheet)
 
 FIELDS = ["event_date", "discovery_date", "gross_loss_amount", "currency", "recovery_amount",
           "business_line", "cause", "event_type"]
@@ -82,6 +83,9 @@ def main():
     if unlabelled:
         sys.exit("hand sheet: %d rows labelled, %d still empty. Finish the sheet, then run this again."
                  % (len(hand_rows), unlabelled))
+    if is_copy(hand_rows, load_sheet(ASSISTANT_SHEET, "author")[0]):
+        sys.exit(COPY_MESSAGE + ". Nothing was frozen and no agreement is reported. "
+                 "To have the assistant's labels checked instead, use scripts/check_labels.py.")
     asst_rows, _, _, _ = load_sheet(ASSISTANT_SHEET, "assistant")
     hand = {r["id"]: r["gold"] for r in hand_rows}
     asst = {r["id"]: r["gold"] for r in asst_rows}
